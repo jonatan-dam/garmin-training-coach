@@ -1,0 +1,620 @@
+"""Throwaway mock-up of the proposed M8 pages. MADE-UP NUMBERS ONLY; reads no personal data.
+
+Not project code. It exists to test the chart recipes and to show the layout.
+Pages are picked with ?page=today|training|recovery|nutrition.
+"""
+
+from __future__ import annotations
+
+import altair as alt
+import numpy as np
+import pandas as pd
+import streamlit as st
+
+st.set_page_config(page_title="Coach mock-up", layout="wide")
+PAGE = st.query_params.get("page", "today")
+TODAY = pd.Timestamp("2026-11-03")
+rng = np.random.default_rng(11)
+
+INK = "#52514e"
+MUTED = "#898781"
+BAND = "#898781"
+UNKNOWN = "#e1e0d9"
+BLUE = "#2a78d6"
+FOOTER = (
+    "Seen together in your data; this does not show what caused it. Scores compare a value with "
+    "your own recent normal. They do not say whether tiredness is physical or mental, and they "
+    "are not medical advice."
+)
+MOCK = "MOCK-UP: every number on this page is made up."
+
+GROUPS = ["Running", "Strength", "Cardio", "Walk & hike", "Ride", "Other"]
+SLOTS = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4", "#008300"]
+ZONES = ["z1 < 60 %", "z2 60-70 %", "z3 70-80 %", "z4 80-90 %", "z5 >= 90 %"]
+ZONE_RAMP = ["#86b6ef", "#5598e7", "#2a78d6", "#1c5cab", "#0d366b"]
+
+# --- weeks: Monday starts, the last one unfinished, one with no watch data, some without runs
+weeks = pd.date_range(end=TODAY - pd.Timedelta(days=TODAY.weekday()), periods=26, freq="7D")
+unknown_week = weeks[8]
+current_week = weeks[-1]
+
+
+def week_axis() -> alt.X:
+    return alt.X(
+        "start:T",
+        title=None,
+        axis=alt.Axis(format="%d %b", labelAngle=0, tickCount="month"),
+    )
+
+
+def unknown_layer(height_field: str = "y") -> alt.Chart:
+    """A pale full-height band for a week with too few watch days: not the same as 0."""
+    frame = pd.DataFrame(
+        {"start": [unknown_week], "end": [unknown_week + pd.Timedelta(days=7)], "note": ["no data"]}
+    )
+    return (
+        alt.Chart(frame)
+        .mark_rect(color=UNKNOWN, opacity=0.8)
+        .encode(x=week_axis(), x2="end:T", tooltip=[alt.Tooltip("note:N", title="Week")])
+    )
+
+
+def ribbon_layer(periods: pd.DataFrame) -> alt.Chart:
+    """A thin strip along the top: logged injury or illness. No strip: nothing logged or unknown."""
+    return (
+        alt.Chart(periods)
+        .mark_rect(color=INK, opacity=0.75)
+        .encode(
+            x=alt.X("start:T", title=None),
+            x2="end:T",
+            y=alt.value(0),
+            y2=alt.value(6),
+            tooltip=[alt.Tooltip("note:N", title="Logged")],
+        )
+    )
+
+
+INJURY = pd.DataFrame(
+    {
+        "start": [pd.Timestamp("2026-08-24")],
+        "end": [pd.Timestamp("2026-09-14")],
+        "note": ["injury: limits running (made up)"],
+    }
+)
+
+
+def week_bars(
+    frame: pd.DataFrame, field: str, title: str, unit: str, ribbon: pd.DataFrame | None = None
+) -> alt.LayerChart:
+    data = frame.copy()
+    data["end"] = data["start"] + pd.Timedelta(days=7)
+    data["so_far"] = data["start"].eq(current_week)
+    bars = (
+        alt.Chart(data[data[field].notna()])
+        .mark_bar(color=BLUE, stroke="#ffffff", strokeWidth=2)
+        .encode(
+            x=week_axis(),
+            x2="end:T",
+            y=alt.Y(f"{field}:Q", title=unit),
+            y2=alt.Y2(datum=0),
+            opacity=alt.condition(alt.datum.so_far, alt.value(0.45), alt.value(1.0)),
+            tooltip=[
+                alt.Tooltip("start:T", title="Week of", format="%d %b %Y"),
+                alt.Tooltip(f"{field}:Q", title=unit, format=".0f"),
+            ],
+        )
+    )
+    layers = unknown_layer() + bars
+    if ribbon is not None:
+        layers = layers + ribbon_layer(ribbon)
+    return layers.properties(height=210, title=title)
+
+
+weekly_rows = []
+for week in weeks:
+    for group, scale in zip(GROUPS, (70, 170, 45, 40, 30, 35), strict=True):
+        present = rng.random() < {"Strength": 0.95, "Running": 0.6}.get(group, 0.35)
+        value = float(rng.gamma(3, scale / 3)) if present else 0.0
+        weekly_rows.append(
+            {"start": week, "group": group, "trimp": np.nan if week == unknown_week else value}
+        )
+weekly = pd.DataFrame(weekly_rows)
+weekly.loc[weekly["start"] == current_week, "trimp"] *= 0.3
+weekly["end"] = weekly["start"] + pd.Timedelta(days=7)
+weekly["so_far"] = weekly["start"].eq(current_week)
+weekly["order"] = weekly["group"].map({g: i for i, g in enumerate(GROUPS)})
+
+running = pd.DataFrame({"start": weeks})
+running["km"] = rng.gamma(3, 6, len(weeks)).round(1)
+no_run = rng.random(len(weeks)) < 0.35
+running.loc[no_run, "km"] = 0.0
+running["climb_m"] = (running["km"] * rng.uniform(6, 25, len(weeks))).round(0)
+running["longest_min"] = (running["km"] * rng.uniform(3, 6, len(weeks))).round(0)
+running.loc[running["start"] == unknown_week, ["km", "climb_m", "longest_min"]] = np.nan
+running.loc[running["start"] == current_week, ["km", "climb_m", "longest_min"]] *= 0.25
+
+strength = pd.DataFrame({"start": weeks})
+strength["sets"] = rng.integers(10, 36, len(weeks)).astype(float)
+strength["tonnage"] = strength["sets"] * rng.uniform(250, 500, len(weeks))
+strength["without_data"] = (rng.random(len(weeks)) < 0.25).astype(int)
+strength.loc[strength["start"] < weeks[4], ["sets", "tonnage"]] = np.nan
+strength.loc[strength["start"] == unknown_week, ["sets", "tonnage"]] = np.nan
+strength.loc[strength["start"] == current_week, ["sets", "tonnage"]] *= 0.3
+
+# --- days
+dates = pd.date_range(end=TODAY, periods=120, freq="D")
+SWITCH = None  # the mock's range has no device switch; the real charts mark it with a rule
+
+
+def recovery_frame(mean: float, wobble: float, worse: int, floor: float) -> pd.DataFrame:
+    values = mean + np.cumsum(rng.normal(0, wobble * 0.05, len(dates))) + rng.normal(
+        0, wobble, len(dates)
+    )
+    frame = pd.DataFrame({"date": dates, "value": values})
+    frame.loc[60:64, "value"] = np.nan  # five days without a value stay as a gap
+    median = frame["value"].rolling(42, min_periods=21).median().shift(1)
+    mad = (
+        frame["value"]
+        .rolling(42, min_periods=21)
+        .apply(lambda x: np.nanmedian(np.abs(x - np.nanmedian(x))) * 1.4826)
+        .shift(1)
+        .clip(lower=floor)
+    )
+    frame["usual"], frame["low"], frame["high"] = median, median - mad, median + mad
+    frame["score"] = worse * (frame["value"] - median) / mad
+    frame["level"] = pd.cut(
+        frame["score"], [1.5, 2, np.inf], labels=["notable", "large"], right=False
+    ).astype("object")
+    frame["trend"] = frame["value"].rolling(7, min_periods=5).median()
+    return frame
+
+
+def recovery_panel(
+    frame: pd.DataFrame, title: str, unit: str, fmt: str = ".0f", levels: bool = True
+) -> alt.LayerChart:
+    x = alt.X("date:T", title=None, axis=alt.Axis(format="%d %b", labelAngle=0))
+    y = alt.Y("value:Q", title=unit, scale=alt.Scale(zero=False))
+    band = alt.Chart(frame).mark_area(color=BAND, opacity=0.2).encode(x=x, y="low:Q", y2="high:Q")
+    usual = alt.Chart(frame).mark_line(color=MUTED, strokeWidth=1).encode(x=x, y="usual:Q")
+    trend = alt.Chart(frame).mark_line(color=BLUE, strokeWidth=2.5).encode(x=x, y="trend:Q")
+    line = (
+        alt.Chart(frame)
+        .mark_line(color="#86b6ef", strokeWidth=1)
+        .encode(
+            x=x,
+            y=y,
+            tooltip=[
+                alt.Tooltip("date:T", title="Date", format="%a %d %b %Y"),
+                alt.Tooltip("value:Q", title=unit, format=fmt),
+                alt.Tooltip("usual:Q", title="Usual", format=fmt),
+                alt.Tooltip("score:Q", title="Score (+ = worse)", format="+.1f"),
+                alt.Tooltip("level:N", title="Level"),
+            ],
+        )
+    )
+    points = (
+        alt.Chart(frame[frame["level"].notna()])
+        .mark_point(filled=True, size=70, color=BLUE, stroke="#ffffff", strokeWidth=2, opacity=1)
+        .encode(
+            x=x,
+            y=y,
+            shape=alt.Shape(
+                "level:N",
+                title=None,
+                legend=None,
+                scale=alt.Scale(domain=["notable", "large"], range=["circle", "diamond"]),
+            ),
+        )
+    )
+    layers = band + usual + line + trend
+    if levels:
+        layers = layers + points
+    return (layers + ribbon_layer(INJURY)).properties(height=205, title=title)
+
+
+hrv = recovery_frame(60, 7, -1, 3)
+rhr = recovery_frame(55, 3, 1, 1.5)
+sleep = recovery_frame(7.25, 0.95, -1, 1 / 3)
+stress = recovery_frame(30, 6, 1, 3)
+battery = recovery_frame(78, 8, -1, 5)
+
+if PAGE == "today":
+    st.title("Today")
+    st.markdown("**Tue 3 Nov 2026**")
+    st.caption(MOCK)
+    st.info(
+        "Data up to: Garmin today · check-in today · food log **16 Oct (18 days ago)** · "
+        "MacroFactor workouts **25 Oct (9 days ago)** · weight 30 Oct",
+        icon=":material/schedule:",
+    )
+    left, middle, right = st.columns(3)
+    with left:
+        st.subheader("Your check-in")
+        a, b = st.columns(2)
+        a.metric("Recovery", "4 / 10")
+        b.metric("Sleep quality", "3 / 5")
+        a.metric("Fatigue", "3 / 5")
+        b.metric("Soreness", "2 / 5")
+        a.metric("Life stress", "3 / 5")
+        b.metric("Illness / injury", "none")
+    with middle:
+        st.subheader("Last night, from the watch")
+        st.metric(
+            "HRV", "48", "usual 60 · lower than usual · notable (1.7)",
+            delta_color="off", delta_arrow="off",
+        )
+        st.metric(
+            "Sleep", "6h52", "usual 7h10 · within your usual range (0.3)",
+            delta_color="off", delta_arrow="off",
+        )
+        st.caption("Garmin's HRV status: BALANCED (an input, not ground truth).")
+    with right:
+        st.subheader("Yesterday, whole day")
+        st.metric(
+            "Resting HR", "56", "usual 55 · within your usual range (0.6)",
+            delta_color="off", delta_arrow="off",
+        )
+        st.metric(
+            "Stress", "27", "usual 30 · better than usual (-0.5)",
+            delta_color="off", delta_arrow="off",
+        )
+        st.caption("Today's resting HR and stress: day not finished, no score yet.")
+    st.markdown("**Also present on low-HRV days**")
+    st.dataframe(
+        pd.DataFrame(
+            {
+                "Present today": ["weekend night", "hard day before"],
+                "On low-HRV days (n=60)": ["52 %", "23 %"],
+                "On other days": ["23 %", "19 %"],
+            }
+        ),
+        hide_index=True,
+        width=480,
+    )
+    st.subheader("Last 7 full days, against your 28-day weekly average")
+    tiles = st.columns(5)
+    tiles[0].metric("Load (TRIMP)", "412", "28-day average 438", delta_color="off", delta_arrow="off")
+    tiles[1].metric("Running", "18 km", "average 21 km", delta_color="off", delta_arrow="off")
+    tiles[2].metric("Climb", "240 m", "average 310 m", delta_color="off", delta_arrow="off")
+    tiles[3].metric("Longest run", "62 min", "28-day longest 95 min", delta_color="off", delta_arrow="off")
+    tiles[4].metric("Strength", "14 sets", "+ 1 session without set data", delta_color="off", delta_arrow="off")
+    st.caption(FOOTER)
+
+elif PAGE == "training":
+    st.title("Training")
+    st.caption(MOCK)
+    st.segmented_control(
+        "Range",
+        ["12 weeks", "26 weeks", "52 weeks", "This watch", "All"],
+        default="26 weeks",
+        label_visibility="collapsed",
+    )
+    x = week_axis()
+    stack = (
+        alt.Chart(weekly[weekly["trimp"].notna()])
+        .mark_bar(stroke="#ffffff", strokeWidth=1)
+        .encode(
+            x=x,
+            x2="end:T",
+            y=alt.Y("sum(trimp):Q", title="TRIMP", stack="zero"),
+            color=alt.Color(
+                "group:N",
+                title=None,
+                sort=GROUPS,
+                scale=alt.Scale(domain=GROUPS, range=SLOTS),
+                legend=alt.Legend(orient="top", direction="horizontal"),
+            ),
+            order=alt.Order("order:Q"),
+            opacity=alt.condition(alt.datum.so_far, alt.value(0.45), alt.value(1.0)),
+            tooltip=[
+                alt.Tooltip("start:T", title="Week of", format="%d %b %Y"),
+                "group:N",
+                alt.Tooltip("sum(trimp):Q", title="TRIMP", format=".0f"),
+            ],
+        )
+    )
+    st.altair_chart(
+        (unknown_layer() + stack).properties(
+            height=320, title="Weekly load by sport (pale column: no watch data; faded: week so far)"
+        ),
+        width="stretch",
+    )
+    daily_rows = pd.DataFrame({"date": dates})
+    acute = rng.gamma(9, 48, len(dates))
+    daily_rows["Last 7 days"] = pd.Series(acute).rolling(5, min_periods=1).mean().to_numpy()
+    daily_rows["Weekly average over 28 days"] = (
+        pd.Series(acute).rolling(28, min_periods=1).mean().to_numpy()
+    )
+    long = daily_rows.melt("date", var_name="window", value_name="trimp")
+    st.altair_chart(
+        alt.Chart(long)
+        .mark_line(strokeWidth=2)
+        .encode(
+            x=alt.X("date:T", title=None, axis=alt.Axis(format="%d %b", labelAngle=0)),
+            y=alt.Y("trimp:Q", title="TRIMP"),
+            color=alt.Color(
+                "window:N",
+                title=None,
+                scale=alt.Scale(
+                    domain=["Last 7 days", "Weekly average over 28 days"], range=[BLUE, MUTED]
+                ),
+                legend=alt.Legend(orient="top", direction="horizontal", labelLimit=320),
+            ),
+        )
+        .properties(height=260, title="How fast load is changing (descriptive, not a risk measure)"),
+        width="stretch",
+    )
+    st.subheader("Running")
+    feet_rows = []
+    FEET = ["Running", "Hiking", "Walking"]
+    for week, km in zip(weeks, running["km"], strict=True):
+        hours = {
+            "Running": 0.0 if pd.isna(km) else km * 0.105,
+            "Hiking": float(rng.gamma(1.2, 0.7)) if rng.random() < 0.3 else 0.0,
+            "Walking": float(rng.gamma(1.5, 0.5)) if rng.random() < 0.55 else 0.0,
+        }
+        for kind in FEET:
+            feet_rows.append(
+                {"start": week, "kind": kind, "hours": np.nan if pd.isna(km) else hours[kind]}
+            )
+    feet = pd.DataFrame(feet_rows)
+    feet["end"] = feet["start"] + pd.Timedelta(days=7)
+    feet["so_far"] = feet["start"].eq(current_week)
+    feet["order"] = feet["kind"].map({k: i for i, k in enumerate(FEET)})
+    feet_chart = (
+        alt.Chart(feet[feet["hours"].notna()])
+        .mark_bar(stroke="#ffffff", strokeWidth=1)
+        .encode(
+            x=x,
+            x2="end:T",
+            y=alt.Y("sum(hours):Q", title="hours", stack="zero"),
+            color=alt.Color(
+                "kind:N",
+                title=None,
+                sort=FEET,
+                scale=alt.Scale(domain=FEET, range=["#2a78d6", "#eb6834", "#1baf7a"]),
+                legend=alt.Legend(orient="top", direction="horizontal"),
+            ),
+            order=alt.Order("order:Q"),
+            opacity=alt.condition(alt.datum.so_far, alt.value(0.45), alt.value(1.0)),
+            tooltip=[
+                alt.Tooltip("start:T", title="Week of", format="%d %b %Y"),
+                "kind:N",
+                alt.Tooltip("sum(hours):Q", title="Hours", format=".1f"),
+            ],
+        )
+    )
+    st.altair_chart(
+        (unknown_layer() + feet_chart + ribbon_layer(INJURY)).properties(
+            height=280, title="Time on feet per week: running at the bottom, then hiking and walking"
+        ),
+        width="stretch",
+    )
+    r1, r2, r3 = st.columns(3)
+    r1.altair_chart(week_bars(running, "km", "Distance per week", "km", INJURY), width="stretch")
+    r2.altair_chart(week_bars(running, "climb_m", "Climb per week", "m", INJURY), width="stretch")
+    r3.altair_chart(week_bars(running, "longest_min", "Longest run", "min", INJURY), width="stretch")
+    st.caption("No bar: no run that week, the watch was worn. Pale column: no watch data. Dark strip along the top: injury or illness logged; no strip means nothing logged or not known. Treadmill runs add no climb: 1 in this range.")
+    zone_rows = []
+    for week in weeks:
+        share = rng.dirichlet((2, 4, 3, 1, 0.1))
+        total = 0 if week == unknown_week else float(rng.gamma(3, 60))
+        for zone, part in zip(ZONES, share, strict=True):
+            zone_rows.append({"start": week, "zone": zone, "minutes": total * part})
+    zone_frame = pd.DataFrame(zone_rows)
+    zone_frame["end"] = zone_frame["start"] + pd.Timedelta(days=7)
+    st.altair_chart(
+        alt.Chart(zone_frame[zone_frame["minutes"] > 0])
+        .mark_bar(stroke="#ffffff", strokeWidth=1)
+        .encode(
+            x=x,
+            x2="end:T",
+            y=alt.Y("sum(minutes):Q", title="min"),
+            color=alt.Color(
+                "zone:O",
+                title="% of HR reserve",
+                scale=alt.Scale(domain=ZONES, range=ZONE_RAMP),
+                legend=alt.Legend(orient="top", direction="horizontal"),
+            ),
+            order=alt.Order("zone:O"),
+        )
+        .properties(height=280, title="Running time in heart-rate zones"),
+        width="stretch",
+    )
+    st.subheader("Strength")
+    s1, s2 = st.columns(2)
+    s1.altair_chart(week_bars(strength, "sets", "Working sets per week", "sets"), width="stretch")
+    REGIONS = ["Lower body", "Upper body", "Other"]
+    tonnage_rows = []
+    for row in strength.itertuples():
+        lower_share = float(rng.uniform(0.35, 0.65))
+        other_share = float(rng.uniform(0.0, 0.05))
+        parts = {
+            "Lower body": row.tonnage * lower_share,
+            "Upper body": row.tonnage * (1 - lower_share - other_share),
+            "Other": row.tonnage * other_share,
+        }
+        for region in REGIONS:
+            tonnage_rows.append({"start": row.start, "region": region, "kg": parts[region]})
+    tonnage = pd.DataFrame(tonnage_rows)
+    tonnage["end"] = tonnage["start"] + pd.Timedelta(days=7)
+    tonnage["so_far"] = tonnage["start"].eq(current_week)
+    tonnage["order"] = tonnage["region"].map({r: i for i, r in enumerate(REGIONS)})
+    tonnage_chart = (
+        alt.Chart(tonnage[tonnage["kg"].notna()])
+        .mark_bar(stroke="#ffffff", strokeWidth=1)
+        .encode(
+            x=week_axis(),
+            x2="end:T",
+            y=alt.Y("sum(kg):Q", title="kg", stack="zero"),
+            color=alt.Color(
+                "region:N",
+                title=None,
+                sort=REGIONS,
+                scale=alt.Scale(domain=REGIONS, range=["#2a78d6", "#eb6834", "#898781"]),
+                legend=alt.Legend(orient="top", direction="horizontal"),
+            ),
+            order=alt.Order("order:Q"),
+            opacity=alt.condition(alt.datum.so_far, alt.value(0.45), alt.value(1.0)),
+            tooltip=[
+                alt.Tooltip("start:T", title="Week of", format="%d %b %Y"),
+                "region:N",
+                alt.Tooltip("sum(kg):Q", title="kg", format=",.0f"),
+            ],
+        )
+    )
+    s2.altair_chart(
+        (unknown_layer() + tonnage_chart).properties(
+            height=250, title="Tonnage per week: total height, split lower and upper"
+        ),
+        width="stretch",
+    )
+    st.caption(
+        "Sets come from MacroFactor. Weeks in this range with a strength session without set data: 6 "
+        "(shown in the table; they are unknown, not 0)."
+    )
+    with st.expander("Sessions and table view"):
+        st.write("Session table: date, sport, duration, distance, climb, TRIMP, zones, RPE, sets, tonnage.")
+
+elif PAGE == "recovery":
+    st.title("Recovery")
+    st.caption(MOCK)
+    st.segmented_control(
+        "Range",
+        ["30 days", "90 days", "This watch", "All"],
+        default="90 days",
+        label_visibility="collapsed",
+    )
+    st.caption(
+        "Thin line: each day. Thick line: 7-day median. Grey band: your usual, ± one spread, from the "
+        "42 days before each date. Circle: notable. Diamond: large. Dark strip along the top: injury "
+        "or illness logged; no strip means nothing logged or not known. Sleep and HRV on a date are "
+        "from the night before that date's training."
+    )
+    st.altair_chart(recovery_panel(hrv, "HRV, lower is worse", "ms"), width="stretch")
+    st.altair_chart(recovery_panel(rhr, "Resting HR, higher is worse", "bpm"), width="stretch")
+    st.altair_chart(recovery_panel(sleep, "Sleep, shorter is worse", "h", ".1f"), width="stretch")
+    st.altair_chart(recovery_panel(stress, "Stress, higher is worse", "Garmin stress"), width="stretch")
+    st.altair_chart(
+        recovery_panel(
+            battery,
+            "Body Battery peak, Garmin's composite: a score, no level",
+            "Body Battery",
+            levels=False,
+        ),
+        width="stretch",
+    )
+    st.caption(FOOTER)
+
+elif PAGE == "nutrition":
+    st.title("Nutrition and weight")
+    st.caption(MOCK)
+    st.warning("Food log ends 16 Oct (18 days ago). Export from MacroFactor and run `coach import-macrofactor`.")
+    days = pd.date_range(end=pd.Timestamp("2026-10-16"), periods=180, freq="D")
+    food = pd.DataFrame({"date": days})
+    food["kcal"] = 3200 + rng.normal(0, 450, len(days))
+    food.loc[rng.random(len(days)) < 0.12, "kcal"] = np.nan
+    food.loc[110:125, "kcal"] = np.nan
+    food["7-day average"] = food["kcal"].rolling(7, min_periods=5).mean()
+    food["28-day average"] = food["kcal"].rolling(28, min_periods=20).mean()
+    food["MacroFactor's estimated TDEE"] = 3180 + np.cumsum(rng.normal(0, 4, len(days)))
+    SERIES = ["7-day average", "28-day average", "MacroFactor's estimated TDEE"]
+    long = food.melt("date", SERIES, "window", "average")
+    x = alt.X("date:T", title=None, axis=alt.Axis(format="%d %b", labelAngle=0))
+    st.altair_chart(
+        alt.Chart(long)
+        .mark_line(strokeWidth=2)
+        .encode(
+            x=x,
+            y=alt.Y("average:Q", title="kcal per day", scale=alt.Scale(zero=False)),
+            color=alt.Color(
+                "window:N",
+                title=None,
+                scale=alt.Scale(domain=SERIES, range=[BLUE, MUTED, "#eb6834"]),
+                legend=alt.Legend(orient="top", direction="horizontal", labelLimit=320),
+            ),
+        )
+        .properties(height=280, title="Calories, logged days only (a gap: too few logged days)"),
+        width="stretch",
+    )
+    food["week"] = food["date"].dt.to_period("W-SUN").dt.start_time
+    food["gap"] = food["kcal"] - food["MacroFactor's estimated TDEE"]
+    balance = food.groupby("week")["gap"].agg(["mean", "count"]).reset_index()
+    balance["average"] = balance["mean"].where(balance["count"] >= 5)
+    balance["end"] = balance["week"] + pd.Timedelta(days=7)
+    balance["side"] = np.where(balance["average"] >= 0, "Above the estimate", "Below the estimate")
+    balance_chart = (
+        alt.Chart(balance[balance["average"].notna()])
+        .mark_bar(stroke="#ffffff", strokeWidth=2)
+        .encode(
+            x=alt.X("week:T", title=None, axis=alt.Axis(format="%d %b", labelAngle=0)),
+            x2="end:T",
+            y=alt.Y("average:Q", title="kcal per day"),
+            y2=alt.Y2(datum=0),
+            color=alt.Color(
+                "side:N",
+                title=None,
+                scale=alt.Scale(
+                    domain=["Above the estimate", "Below the estimate"], range=["#eb6834", BLUE]
+                ),
+                legend=alt.Legend(orient="top", direction="horizontal", labelLimit=320),
+            ),
+            tooltip=[
+                alt.Tooltip("week:T", title="Week of", format="%d %b %Y"),
+                alt.Tooltip("average:Q", title="Average per day", format="+,.0f"),
+                alt.Tooltip("count:Q", title="Days logged"),
+            ],
+        )
+    )
+    st.altair_chart(
+        balance_chart.properties(
+            height=260, title="Ate above or below MacroFactor's estimated TDEE, per week"
+        ),
+        width="stretch",
+    )
+    st.caption(
+        "Average per logged day; a week needs at least 5. Both numbers are estimates: MacroFactor's "
+        "comes from its own model, which uses your logged food and weight."
+    )
+    counts = food.groupby("week")["kcal"].count().rename("logged").reset_index()
+    counts["week_end"] = counts["week"] + pd.Timedelta(days=7)
+    st.altair_chart(
+        alt.Chart(counts)
+        .mark_bar(color=MUTED, stroke="#ffffff", strokeWidth=2)
+        .encode(
+            x=alt.X("week:T", title=None, axis=alt.Axis(format="%d %b", labelAngle=0)),
+            x2="week_end:T",
+            y=alt.Y("logged:Q", title="days", scale=alt.Scale(domain=[0, 7])),
+            y2=alt.Y2(datum=0),
+        )
+        .properties(height=150, title="Days logged per week"),
+        width="stretch",
+    )
+    protein = food[["date"]].copy()
+    protein["grams"] = (165 + rng.normal(0, 22, len(days)))
+    protein.loc[food["kcal"].isna(), "grams"] = np.nan
+    protein["average"] = protein["grams"].rolling(28, min_periods=20).mean()
+    st.altair_chart(
+        alt.Chart(protein)
+        .mark_line(strokeWidth=2, color=BLUE)
+        .encode(x=x, y=alt.Y("average:Q", title="g per day", scale=alt.Scale(zero=False)))
+        .properties(
+            height=230,
+            title="Protein, 28-day average: at least this much (macros complete on 30 % of these days)",
+        ),
+        width="stretch",
+    )
+    weigh_days = pd.date_range(end=pd.Timestamp("2026-10-30"), periods=180, freq="D")
+    weight = pd.DataFrame({"date": weigh_days})
+    weight["kg"] = 80 + np.cumsum(rng.normal(0, 0.03, len(weigh_days))) + rng.normal(0, 0.5, len(weigh_days))
+    weight.loc[rng.random(len(weigh_days)) < 0.3, "kg"] = np.nan
+    weight["trend"] = weight["kg"].rolling(7, min_periods=3).mean()
+    dots = alt.Chart(weight).mark_point(filled=True, color=MUTED, size=18, opacity=0.6).encode(
+        x=x, y=alt.Y("kg:Q", title="kg", scale=alt.Scale(zero=False))
+    )
+    trend = alt.Chart(weight).mark_line(color=BLUE, strokeWidth=2).encode(x=x, y="trend:Q")
+    st.altair_chart(
+        (dots + trend).properties(height=260, title="Weight: weigh-ins and 7-day average"),
+        width="stretch",
+    )
+    st.caption("Trends only, no single-day figures. Protein is a lower bound on days with quick-added calories.")

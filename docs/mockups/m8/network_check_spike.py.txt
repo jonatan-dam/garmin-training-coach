@@ -1,0 +1,186 @@
+"""Second spike run: wait until the charts have rendered, record only the page's own requests.
+
+Uses the Chrome DevTools Protocol, so Chrome's own background traffic is not counted. As before,
+nothing can leave the PC: the browser maps every host except localhost to NOTFOUND and the server
+has a dead proxy. Requests that the page attempts are still reported through `Network` events.
+"""
+
+from __future__ import annotations
+
+import base64
+import json
+import os
+import subprocess
+import sys
+import time
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+from websockets.sync.client import connect
+
+S = Path(sys.argv[1])
+PY = S / "st_env" / "Scripts" / "python.exe"
+APP = S / "st_scripts" / "trial_app.py"
+CWD = S / "st_cwd"
+HOME = CWD / "home"
+CHROME = Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe")
+DEBUG_PORT = 9333
+OPENER = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+
+BASE = ["--server.address=localhost", "--server.headless=true", "--server.fileWatcherType=none"]
+CONFIGS = {
+    "telemetry_default": (8598, BASE),
+    "locked": (8597, BASE + ["--browser.gatherUsageStats=false", "--client.toolbarMode=viewer"]),
+}
+
+
+def get_json(url: str):
+    with OPENER.open(url, timeout=3) as response:
+        return json.load(response)
+
+
+def wait_for(probe, seconds: float, what: str):
+    deadline = time.monotonic() + seconds
+    while time.monotonic() < deadline:
+        try:
+            result = probe()
+            if result:
+                return result
+        except OSError:
+            pass
+        time.sleep(0.5)
+    raise TimeoutError(what)
+
+
+class Page:
+    def __init__(self, url: str):
+        self.ws = connect(url, max_size=None, origin=None, proxy=None)
+        self.next_id = 0
+        self.events: list[dict] = []
+
+    def call(self, method: str, **params):
+        self.next_id += 1
+        message_id = self.next_id
+        self.ws.send(json.dumps({"id": message_id, "method": method, "params": params}))
+        while True:
+            message = json.loads(self.ws.recv(timeout=30))
+            if message.get("id") == message_id:
+                if "error" in message:
+                    raise RuntimeError(f"{method}: {message['error']}")
+                return message["result"]
+            self.events.append(message)
+
+    def value(self, expression: str):
+        return self.call("Runtime.evaluate", expression=expression, returnByValue=True)["result"].get(
+            "value"
+        )
+
+
+COUNT_CHARTS = "document.querySelectorAll('.vega-embed canvas, .vega-embed svg').length"
+
+for name, (port, flags) in CONFIGS.items():
+    env = dict(os.environ, USERPROFILE=str(HOME), HOME=str(HOME))
+    env.update(HTTP_PROXY="http://127.0.0.1:9", HTTPS_PROXY="http://127.0.0.1:9", NO_PROXY="localhost")
+    log = CWD / f"server_cdp_{name}.log"
+    with log.open("w", encoding="utf-8") as sink:
+        server = subprocess.Popen(
+            [str(PY), "-m", "streamlit", "run", str(APP), f"--server.port={port}", *flags],
+            cwd=CWD,
+            env=env,
+            stdout=sink,
+            stderr=subprocess.STDOUT,
+        )
+    chrome = None
+    try:
+        wait_for(
+            lambda: OPENER.open(f"http://localhost:{port}/_stcore/health", timeout=2).status == 200,
+            45,
+            "server health",
+        )
+        chrome = subprocess.Popen(
+            [
+                str(CHROME),
+                "--headless=new",
+                "--no-first-run",
+                "--no-default-browser-check",
+                f"--user-data-dir={CWD / f'chrome_cdp_{name}'}",
+                "--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE localhost, EXCLUDE 127.0.0.1",
+                f"--remote-debugging-port={DEBUG_PORT}",
+                "--window-size=1400,1800",
+                "about:blank",
+            ],
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+        targets = wait_for(
+            lambda: [
+                t
+                for t in get_json(f"http://localhost:{DEBUG_PORT}/json")
+                if t.get("type") == "page"
+            ],
+            30,
+            "debug targets",
+        )
+        page = Page(targets[0]["webSocketDebuggerUrl"])
+        page.call("Network.enable")
+        page.call("Page.enable")
+        page.call("Runtime.enable")
+        page.call(
+            "Emulation.setEmulatedMedia",
+            features=[{"name": "prefers-color-scheme", "value": "light"}],
+        )
+        started = time.perf_counter()
+        page.call("Page.navigate", url=f"http://localhost:{port}/")
+        charts = 0
+        deadline = time.monotonic() + 60
+        while time.monotonic() < deadline:
+            charts = page.value(COUNT_CHARTS) or 0
+            if charts >= 3:
+                break
+            time.sleep(0.5)
+        rendered = time.perf_counter() - started
+        # Give anything that fires after the render (metrics, version checks) time to show up.
+        time.sleep(8)
+        page.value("1")
+        body = page.value("document.body.innerText") or ""
+        buttons = page.value(
+            "Array.from(document.querySelectorAll('[data-testid=stToolbar] *, "
+            "[data-testid=stAppDeployButton]')).map(e => e.getAttribute('data-testid'))"
+            ".filter(Boolean).join(',')"
+        )
+        shot = page.call(
+            "Page.captureScreenshot", format="png", captureBeyondViewport=True
+        )
+        (CWD / f"cdp_{name}.png").write_bytes(base64.b64decode(shot["data"]))
+        urls: list[str] = []
+        for event in page.events:
+            method = event.get("method")
+            if method == "Network.requestWillBeSent":
+                urls.append(event["params"]["request"]["url"])
+            elif method == "Network.webSocketCreated":
+                urls.append(event["params"]["url"])
+        hosts: dict[str, int] = {}
+        for url in urls:
+            parts = urllib.parse.urlsplit(url)
+            key = f"{parts.scheme}://{parts.netloc}" if parts.netloc else parts.scheme
+            hosts[key] = hosts.get(key, 0) + 1
+        print(f"== {name}: {charts} chart(s) rendered after {rendered:.1f} s")
+        print("   'M8 spike' text on the page:", "M8 spike" in body)
+        print("   page's own requests by host:")
+        for host, count in sorted(hosts.items()):
+            print(f"     {host:40} {count}")
+        print("   external:", sorted({u for u in urls if "localhost" not in u and not u.startswith(("data:", "blob:"))}))
+        print("   toolbar test ids:", buttons)
+    finally:
+        if chrome is not None:
+            chrome.terminate()
+            try:
+                chrome.wait(timeout=10)
+            except subprocess.TimeoutExpired:
+                chrome.kill()
+        server.terminate()
+        try:
+            server.wait(timeout=15)
+        except subprocess.TimeoutExpired:
+            server.kill()
