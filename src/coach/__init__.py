@@ -1,0 +1,1 @@
+"""Personal Garmin training coach."""
