@@ -1,0 +1,215 @@
+{
+  "version": 3,
+  "note": "Single source of journal questions for the phone app (journal_app/) and Python. `spec` is copied verbatim from the 'Scale / options' column of docs/journal.md; tests/test_journal_questions.py fails if they drift apart. Never change an anchor or option once logging has started: add a field and bump `version` instead. A field with `since_version` belongs to entries of that version and later only, so older entries stay valid without it.",
+  "forms": {
+    "morning": {
+      "title": "Morning check-in",
+      "instructions": "Log after waking, before looking at Garmin scores, so your rating is not anchored to the watch.",
+      "fields": [
+        {
+          "id": "recovery",
+          "label": "Recovery",
+          "required": true,
+          "type": "scale",
+          "min": 0,
+          "max": 10,
+          "anchors": {
+            "0": "very poorly recovered / extremely tired",
+            "5": "adequately recovered",
+            "10": "very well recovered / highly energetic"
+          },
+          "spec": "Perceived recovery 0–10. 0 = very poorly recovered / extremely tired; 5 = adequately recovered; 10 = very well recovered / highly energetic. **Primary model target.**"
+        },
+        {
+          "id": "sleep_quality",
+          "label": "Sleep quality",
+          "required": true,
+          "type": "scale",
+          "min": 1,
+          "max": 5,
+          "anchors": {"1": "very poor", "3": "normal", "5": "very good"},
+          "spec": "1–5. 1 = very poor, 3 = normal, 5 = very good"
+        },
+        {
+          "id": "fatigue",
+          "label": "Fatigue",
+          "required": true,
+          "type": "scale",
+          "min": 1,
+          "max": 5,
+          "anchors": {"1": "fresh", "3": "normal", "5": "exhausted"},
+          "spec": "1–5. 1 = fresh, 3 = normal, 5 = exhausted"
+        },
+        {
+          "id": "soreness",
+          "label": "Soreness",
+          "required": true,
+          "type": "scale",
+          "min": 1,
+          "max": 5,
+          "anchors": {"1": "none", "3": "noticeable", "5": "very sore"},
+          "spec": "1–5. 1 = none, 3 = noticeable, 5 = very sore"
+        },
+        {
+          "id": "stress",
+          "label": "Life stress",
+          "required": true,
+          "type": "scale",
+          "min": 1,
+          "max": 5,
+          "anchors": {"1": "very relaxed", "3": "normal", "5": "very stressed"},
+          "spec": "Life stress, 1–5. 1 = very relaxed, 3 = normal, 5 = very stressed"
+        },
+        {
+          "id": "yesterday_training",
+          "label": "Yesterday's training, all together, felt",
+          "required": true,
+          "since_version": 2,
+          "type": "choice",
+          "options": [
+            {"code": "too_light", "text": "Too light"},
+            {"code": "about_right", "text": "About right"},
+            {"code": "too_much", "text": "Too much"},
+            {"code": "no_training", "text": "No training"}
+          ],
+          "spec": "Yesterday's training, all together, felt: Too light / About right / Too much / No training"
+        },
+        {
+          "id": "yesterday_vs_card",
+          "label": "Yesterday's training, compared with the card",
+          "required": true,
+          "since_version": 3,
+          "type": "choice",
+          "options": [
+            {"code": "as_said", "text": "As it said"},
+            {"code": "more", "text": "More than it said"},
+            {"code": "less", "text": "Less than it said"},
+            {"code": "not_seen", "text": "Didn't see the card"}
+          ],
+          "spec": "Yesterday's training, compared with the card: As it said / More than it said / Less than it said / Didn't see the card"
+        },
+        {
+          "id": "illness",
+          "label": "Illness",
+          "required": true,
+          "type": "choice",
+          "options": [
+            {"code": "none", "text": "None"},
+            {"code": "above_neck", "text": "Mild, above the neck only (runny nose, sore throat)"},
+            {"code": "below_neck_or_fever", "text": "Below the neck or fever (chest, aches, stomach, fever)"}
+          ],
+          "spec": "None / Mild, above the neck only (runny nose, sore throat) / Below the neck or fever (chest, aches, stomach, fever)"
+        },
+        {
+          "id": "injury_running",
+          "label": "Effect of any pain/injury on running",
+          "required": true,
+          "type": "choice",
+          "options": [
+            {"code": "none", "text": "None"},
+            {"code": "niggle", "text": "Niggle, can run normally"},
+            {"code": "limits", "text": "Limits running"},
+            {"code": "prevents", "text": "Prevents running"}
+          ],
+          "spec": "Effect of any pain/injury on running: None / Niggle, can run normally / Limits running / Prevents running"
+        },
+        {
+          "id": "injury_strength",
+          "label": "Effect of any pain/injury on strength training",
+          "required": true,
+          "type": "choice",
+          "options": [
+            {"code": "none", "text": "None"},
+            {"code": "niggle", "text": "Niggle, can train normally"},
+            {"code": "limits", "text": "Limits strength training"},
+            {"code": "prevents", "text": "Prevents strength training"}
+          ],
+          "spec": "Effect of any pain/injury on strength training: None / Niggle, can train normally / Limits strength training / Prevents strength training"
+        },
+        {
+          "id": "pain_location",
+          "label": "Pain location",
+          "required": false,
+          "type": "text",
+          "max_length": 200,
+          "spec": "Free text, e.g. \"left Achilles\""
+        },
+        {
+          "id": "saw_garmin_first",
+          "label": "Did you see Garmin's scores before answering?",
+          "required": true,
+          "type": "choice",
+          "options": [
+            {"code": "yes", "text": "Yes"},
+            {"code": "no", "text": "No"}
+          ],
+          "spec": "Yes / No — did you see Garmin's scores before answering?"
+        },
+        {
+          "id": "notes",
+          "label": "Notes",
+          "required": false,
+          "type": "text",
+          "max_length": 2000,
+          "spec": "Free text: travel, late night, unusual events"
+        }
+      ]
+    },
+    "session": {
+      "title": "Post-session entry",
+      "instructions": "Log about 30 minutes after finishing. If two sessions of the same sport fall on one day, add the approximate start time to notes.",
+      "fields": [
+        {
+          "id": "sport",
+          "label": "Sport",
+          "required": true,
+          "type": "choice",
+          "options": [
+            {"code": "run", "text": "Run"},
+            {"code": "trail_run", "text": "Trail run"},
+            {"code": "ride", "text": "Ride"},
+            {"code": "strength", "text": "Strength"},
+            {"code": "hike", "text": "Hike"},
+            {"code": "other", "text": "Other"}
+          ],
+          "spec": "Run / Trail run / Ride / Strength / Hike / Other"
+        },
+        {
+          "id": "session_rpe",
+          "label": "Session effort (RPE)",
+          "required": true,
+          "type": "scale",
+          "min": 0,
+          "max": 10,
+          "anchors": {
+            "0": "rest",
+            "2": "easy",
+            "3": "moderate",
+            "5": "hard",
+            "7": "very hard",
+            "10": "maximal"
+          },
+          "spec": "Effort for the whole session, 0–10. 0 = rest, 2 = easy, 3 = moderate, 5 = hard, 7 = very hard, 10 = maximal"
+        },
+        {
+          "id": "performance",
+          "label": "Performance vs. expectation",
+          "required": true,
+          "type": "scale",
+          "min": 1,
+          "max": 5,
+          "anchors": {"1": "much worse", "3": "as expected", "5": "much better"},
+          "spec": "Compared with what you expected, 1–5. 1 = much worse, 3 = as expected, 5 = much better"
+        },
+        {
+          "id": "notes",
+          "label": "Notes",
+          "required": false,
+          "type": "text",
+          "max_length": 2000,
+          "spec": "Free text"
+        }
+      ]
+    }
+  }
+}
