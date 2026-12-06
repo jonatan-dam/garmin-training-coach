@@ -1,0 +1,3251 @@
+{
+ "schema": 1,
+ "today": "2026-11-04",
+ "published_at": "2026-11-04T07:12:00+01:00",
+ "garmin_fetched_at": "2026-11-04T07:10:00+01:00",
+ "problems": [],
+ "sources": [
+  {
+   "source": "Garmin",
+   "last_date": "2026-11-04",
+   "command": "coach fetch"
+  },
+  {
+   "source": "Workouts",
+   "last_date": "2026-10-26",
+   "command": "coach import-macrofactor"
+  }
+ ],
+ "night": {
+  "date": "2026-11-04",
+  "metrics": [
+   {
+    "metric": "hrv_last_night_avg",
+    "label": "HRV",
+    "value": 62.0,
+    "text": "62",
+    "usual": 54.0,
+    "usual_text": "54",
+    "score": -1.08,
+    "level": "none",
+    "partial": false,
+    "wording": "within your usual range (-1.1)"
+   },
+   {
+    "metric": "sleep_s",
+    "label": "Sleep",
+    "value": 23246.0,
+    "text": "6h27",
+    "usual": 26804.5,
+    "usual_text": "7h27",
+    "score": 1.6,
+    "level": "notable",
+    "partial": false,
+    "wording": "shorter than usual · notable (1.6)"
+   }
+  ],
+  "garmin_hrv_status": "BALANCED"
+ },
+ "whole_day": {
+  "date": "2026-11-03",
+  "metrics": [
+   {
+    "metric": "rhr_bpm",
+    "label": "Resting HR",
+    "value": 57.0,
+    "text": "57",
+    "usual": 56.5,
+    "usual_text": "56",
+    "score": 0.33,
+    "level": "none",
+    "partial": false,
+    "wording": "within your usual range (+0.3)"
+   },
+   {
+    "metric": "stress_avg",
+    "label": "Stress",
+    "value": 32.0,
+    "text": "32",
+    "usual": 29.0,
+    "usual_text": "29",
+    "score": 0.51,
+    "level": "none",
+    "partial": false,
+    "wording": "within your usual range (+0.5)"
+   }
+  ]
+ },
+ "unfinished": {
+  "date": "2026-11-04",
+  "metrics": [
+   {
+    "metric": "rhr_bpm",
+    "label": "Resting HR",
+    "value": 54.0,
+    "text": "54",
+    "usual": 56.5,
+    "usual_text": "56",
+    "score": null,
+    "level": null,
+    "partial": true,
+    "wording": "day not finished, no score yet"
+   },
+   {
+    "metric": "stress_avg",
+    "label": "Stress",
+    "value": 25.0,
+    "text": "25",
+    "usual": 29.5,
+    "usual_text": "30",
+    "score": null,
+    "level": null,
+    "partial": true,
+    "wording": "day not finished, no score yet"
+   },
+   {
+    "metric": "body_battery_max",
+    "label": "Body Battery",
+    "value": 82.0,
+    "text": "82",
+    "usual": 76.5,
+    "usual_text": "76",
+    "score": null,
+    "level": null,
+    "partial": true,
+    "wording": "day not finished, no score yet"
+   }
+  ]
+ },
+ "context": [
+  {
+   "date": "2026-11-04",
+   "metric": "sleep_s",
+   "label": "Sleep",
+   "word": "short-sleep",
+   "flagged_days": 24,
+   "too_few_days": false,
+   "rates": [
+    {
+     "label": "hard day before",
+     "on_flagged": "42%",
+     "on_other": "20%"
+    },
+    {
+     "label": "load rising",
+     "on_flagged": "20%",
+     "on_other": "17%"
+    }
+   ],
+   "logged": []
+  }
+ ],
+ "window": {
+  "end": "2026-11-03",
+  "items": [
+   {
+    "key": "load",
+    "label": "Load (TRIMP)",
+    "value": 447.69,
+    "text": "448",
+    "average": 307.64,
+    "compare": "28-day average 308",
+    "note": null
+   },
+   {
+    "key": "time_on_feet",
+    "label": "Time on feet",
+    "value": 20623.82,
+    "text": "5h44",
+    "average": 11683.68,
+    "compare": "28-day average 3h15",
+    "note": null
+   },
+   {
+    "key": "time_ran",
+    "label": "Time ran",
+    "value": 11623.82,
+    "text": "3h14",
+    "average": 8533.68,
+    "compare": "28-day average 2h22",
+    "note": null
+   },
+   {
+    "key": "distance",
+    "label": "Running distance",
+    "value": 30590.3,
+    "text": "31 km",
+    "average": 22565.59,
+    "compare": "28-day average 23 km",
+    "note": null
+   },
+   {
+    "key": "climb",
+    "label": "Running climb",
+    "value": 644.13,
+    "text": "644 m",
+    "average": 271.09,
+    "compare": "28-day average 271 m",
+    "note": null
+   },
+   {
+    "key": "longest_run",
+    "label": "Longest run",
+    "value": 7947.09,
+    "text": "132 min",
+    "average": 8554.05,
+    "compare": "28-day longest 143 min",
+    "note": null
+   },
+   {
+    "key": "sets",
+    "label": "Strength",
+    "value": null,
+    "text": "no set data",
+    "average": 18.75,
+    "compare": "28-day average at least 19 sets",
+    "note": "2 sessions without set data"
+   },
+   {
+    "key": "tonnage",
+    "label": "Tonnage",
+    "value": null,
+    "text": "no set data",
+    "average": 8683.84,
+    "compare": "28-day average at least 8.7 t",
+    "note": null
+   }
+  ]
+ },
+ "sessions": [
+  {
+   "date": "2026-11-04",
+   "sessions": [
+    {
+     "sport": "Run",
+     "duration_text": "0h30",
+     "distance_text": "5.0 km",
+     "climb_text": "40 m",
+     "trimp_text": "34",
+     "session_rpe": null
+    }
+   ],
+   "load": 34.32,
+   "load_text": "34",
+   "without_trimp": 0,
+   "time_on_feet_text": "0h30",
+   "note": null
+  },
+  {
+   "date": "2026-11-03",
+   "sessions": [
+    {
+     "sport": "Run",
+     "duration_text": "1h01",
+     "distance_text": "10 km",
+     "climb_text": "36 m",
+     "trimp_text": "90",
+     "session_rpe": null
+    }
+   ],
+   "load": 89.59,
+   "load_text": "90",
+   "without_trimp": 0,
+   "time_on_feet_text": "1h01",
+   "note": null
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-11-04",
+   "metrics": [
+    {
+     "metric": "hrv_last_night_avg",
+     "label": "HRV",
+     "value": 62.0,
+     "text": "62",
+     "usual": 54.0,
+     "usual_text": "54",
+     "score": -1.08,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-1.1)",
+     "trend_text": "52",
+     "trend_score": 0.51,
+     "sustained": false
+    },
+    {
+     "metric": "rhr_bpm",
+     "label": "Resting HR",
+     "value": 54.0,
+     "text": "54",
+     "usual": 56.5,
+     "usual_text": "56",
+     "score": null,
+     "level": null,
+     "partial": true,
+     "wording": "day not finished, no score yet",
+     "trend_text": "56",
+     "trend_score": -0.33,
+     "sustained": false
+    },
+    {
+     "metric": "sleep_s",
+     "label": "Sleep",
+     "value": 23246.0,
+     "text": "6h27",
+     "usual": 26804.5,
+     "usual_text": "7h27",
+     "score": 1.6,
+     "level": "notable",
+     "partial": false,
+     "wording": "shorter than usual · notable (1.6)",
+     "trend_text": "7h25",
+     "trend_score": -0.11,
+     "sustained": false
+    },
+    {
+     "metric": "stress_avg",
+     "label": "Stress",
+     "value": 25.0,
+     "text": "25",
+     "usual": 29.5,
+     "usual_text": "30",
+     "score": null,
+     "level": null,
+     "partial": true,
+     "wording": "day not finished, no score yet",
+     "trend_text": "31",
+     "trend_score": 0.48,
+     "sustained": false
+    },
+    {
+     "metric": "body_battery_max",
+     "label": "Body Battery",
+     "value": 82.0,
+     "text": "82",
+     "usual": 76.5,
+     "usual_text": "76",
+     "score": null,
+     "level": null,
+     "partial": true,
+     "wording": "day not finished, no score yet",
+     "trend_text": "78",
+     "trend_score": -0.25,
+     "sustained": false
+    }
+   ],
+   "families": [
+    {
+     "label": "HRV and resting HR",
+     "level": "none"
+    },
+    {
+     "label": "Sleep",
+     "level": "notable"
+    },
+    {
+     "label": "Check-in",
+     "level": "notable"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-03",
+   "metrics": [
+    {
+     "metric": "hrv_last_night_avg",
+     "label": "HRV",
+     "value": 49.0,
+     "text": "49",
+     "usual": 54.0,
+     "usual_text": "54",
+     "score": 0.67,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+0.7)",
+     "trend_text": "50",
+     "trend_score": 0.84,
+     "sustained": false
+    },
+    {
+     "metric": "rhr_bpm",
+     "label": "Resting HR",
+     "value": 57.0,
+     "text": "57",
+     "usual": 56.5,
+     "usual_text": "56",
+     "score": 0.33,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+0.3)",
+     "trend_text": "56",
+     "trend_score": -0.67,
+     "sustained": false
+    },
+    {
+     "metric": "sleep_s",
+     "label": "Sleep",
+     "value": 27997.0,
+     "text": "7h47",
+     "usual": 26659.5,
+     "usual_text": "7h24",
+     "score": -0.6,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-0.6)",
+     "trend_text": "7h47",
+     "trend_score": -0.68,
+     "sustained": false
+    },
+    {
+     "metric": "stress_avg",
+     "label": "Stress",
+     "value": 32.0,
+     "text": "32",
+     "usual": 29.0,
+     "usual_text": "29",
+     "score": 0.51,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+0.5)",
+     "trend_text": "31",
+     "trend_score": 0.48,
+     "sustained": false
+    },
+    {
+     "metric": "body_battery_max",
+     "label": "Body Battery",
+     "value": 71.0,
+     "text": "71",
+     "usual": 77.0,
+     "usual_text": "77",
+     "score": 0.74,
+     "level": null,
+     "partial": false,
+     "wording": "within your usual range (+0.7)",
+     "trend_text": "78",
+     "trend_score": -0.13,
+     "sustained": false
+    }
+   ],
+   "families": [
+    {
+     "label": "HRV and resting HR",
+     "level": "none"
+    },
+    {
+     "label": "Sleep",
+     "level": "none"
+    },
+    {
+     "label": "Stress",
+     "level": "none"
+    },
+    {
+     "label": "Check-in",
+     "level": "notable"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-02",
+   "metrics": [
+    {
+     "metric": "hrv_last_night_avg",
+     "label": "HRV",
+     "value": 52.0,
+     "text": "52",
+     "usual": 54.0,
+     "usual_text": "54",
+     "score": 0.22,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+0.2)",
+     "trend_text": "52",
+     "trend_score": 0.4,
+     "sustained": false
+    },
+    {
+     "metric": "rhr_bpm",
+     "label": "Resting HR",
+     "value": 57.0,
+     "text": "57",
+     "usual": 56.0,
+     "usual_text": "56",
+     "score": 0.67,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+0.7)",
+     "trend_text": "56",
+     "trend_score": -0.67,
+     "sustained": false
+    },
+    {
+     "metric": "sleep_s",
+     "label": "Sleep",
+     "value": 23390.0,
+     "text": "6h30",
+     "usual": 26659.5,
+     "usual_text": "7h24",
+     "score": 1.46,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+1.5)",
+     "trend_text": "7h51",
+     "trend_score": -0.87,
+     "sustained": false
+    },
+    {
+     "metric": "stress_avg",
+     "label": "Stress",
+     "value": 24.0,
+     "text": "24",
+     "usual": 29.0,
+     "usual_text": "29",
+     "score": -0.84,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-0.8)",
+     "trend_text": "30",
+     "trend_score": 0.34,
+     "sustained": false
+    },
+    {
+     "metric": "body_battery_max",
+     "label": "Body Battery",
+     "value": 66.0,
+     "text": "66",
+     "usual": 77.5,
+     "usual_text": "78",
+     "score": 1.55,
+     "level": null,
+     "partial": false,
+     "wording": "within your usual range (+1.6)",
+     "trend_text": "79",
+     "trend_score": -0.31,
+     "sustained": false
+    }
+   ],
+   "families": [
+    {
+     "label": "HRV and resting HR",
+     "level": "none"
+    },
+    {
+     "label": "Sleep",
+     "level": "none"
+    },
+    {
+     "label": "Stress",
+     "level": "none"
+    },
+    {
+     "label": "Check-in",
+     "level": "notable"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-01",
+   "metrics": [
+    {
+     "metric": "hrv_last_night_avg",
+     "label": "HRV",
+     "value": 58.0,
+     "text": "58",
+     "usual": 54.0,
+     "usual_text": "54",
+     "score": -0.45,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-0.4)",
+     "trend_text": "52",
+     "trend_score": 0.51,
+     "sustained": false
+    },
+    {
+     "metric": "rhr_bpm",
+     "label": "Resting HR",
+     "value": 56.0,
+     "text": "56",
+     "usual": 56.5,
+     "usual_text": "56",
+     "score": -0.22,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-0.2)",
+     "trend_text": "56",
+     "trend_score": -0.67,
+     "sustained": false
+    },
+    {
+     "metric": "sleep_s",
+     "label": "Sleep",
+     "value": 26696.0,
+     "text": "7h25",
+     "usual": 26438.5,
+     "usual_text": "7h21",
+     "score": -0.11,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-0.1)",
+     "trend_text": "7h51",
+     "trend_score": -0.96,
+     "sustained": false
+    },
+    {
+     "metric": "stress_avg",
+     "label": "Stress",
+     "value": 33.0,
+     "text": "33",
+     "usual": 29.0,
+     "usual_text": "29",
+     "score": 0.67,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+0.7)",
+     "trend_text": "30",
+     "trend_score": 0.25,
+     "sustained": false
+    },
+    {
+     "metric": "body_battery_max",
+     "label": "Body Battery",
+     "value": 78.0,
+     "text": "78",
+     "usual": 77.5,
+     "usual_text": "78",
+     "score": -0.06,
+     "level": null,
+     "partial": false,
+     "wording": "within your usual range (-0.1)",
+     "trend_text": "80",
+     "trend_score": -0.43,
+     "sustained": false
+    }
+   ],
+   "families": [
+    {
+     "label": "HRV and resting HR",
+     "level": "none"
+    },
+    {
+     "label": "Sleep",
+     "level": "none"
+    },
+    {
+     "label": "Stress",
+     "level": "none"
+    },
+    {
+     "label": "Check-in",
+     "level": "none"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-31",
+   "metrics": [
+    {
+     "metric": "hrv_last_night_avg",
+     "label": "HRV",
+     "value": 50.0,
+     "text": "50",
+     "usual": 55.0,
+     "usual_text": "55",
+     "score": 0.67,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+0.7)",
+     "trend_text": "52",
+     "trend_score": 0.4,
+     "sustained": false
+    },
+    {
+     "metric": "rhr_bpm",
+     "label": "Resting HR",
+     "value": 56.0,
+     "text": "56",
+     "usual": 57.0,
+     "usual_text": "57",
+     "score": -0.67,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-0.7)",
+     "trend_text": "56",
+     "trend_score": -0.67,
+     "sustained": false
+    },
+    {
+     "metric": "sleep_s",
+     "label": "Sleep",
+     "value": 25014.0,
+     "text": "6h57",
+     "usual": 26438.5,
+     "usual_text": "7h21",
+     "score": 0.62,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+0.6)",
+     "trend_text": "8h18",
+     "trend_score": -1.87,
+     "sustained": false
+    },
+    {
+     "metric": "stress_avg",
+     "label": "Stress",
+     "value": 38.0,
+     "text": "38",
+     "usual": 29.0,
+     "usual_text": "29",
+     "score": 1.73,
+     "level": "notable",
+     "partial": false,
+     "wording": "higher than usual · notable (1.7)",
+     "trend_text": "30",
+     "trend_score": 0.29,
+     "sustained": false
+    },
+    {
+     "metric": "body_battery_max",
+     "label": "Body Battery",
+     "value": 79.0,
+     "text": "79",
+     "usual": 77.5,
+     "usual_text": "78",
+     "score": -0.18,
+     "level": null,
+     "partial": false,
+     "wording": "within your usual range (-0.2)",
+     "trend_text": "80",
+     "trend_score": -0.4,
+     "sustained": false
+    }
+   ],
+   "families": [
+    {
+     "label": "HRV and resting HR",
+     "level": "none"
+    },
+    {
+     "label": "Sleep",
+     "level": "none"
+    },
+    {
+     "label": "Stress",
+     "level": "notable"
+    },
+    {
+     "label": "Check-in",
+     "level": "notable"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "metrics": [
+    {
+     "metric": "hrv_last_night_avg",
+     "label": "HRV",
+     "value": 46.0,
+     "text": "46",
+     "usual": 55.0,
+     "usual_text": "55",
+     "score": 1.21,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+1.2)",
+     "trend_text": "56",
+     "trend_score": -0.27,
+     "sustained": false
+    },
+    {
+     "metric": "rhr_bpm",
+     "label": "Resting HR",
+     "value": 55.0,
+     "text": "55",
+     "usual": 57.0,
+     "usual_text": "57",
+     "score": -1.33,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-1.3)",
+     "trend_text": "56",
+     "trend_score": -0.67,
+     "sustained": false
+    },
+    {
+     "metric": "sleep_s",
+     "label": "Sleep",
+     "value": 30225.0,
+     "text": "8h24",
+     "usual": 26438.5,
+     "usual_text": "7h21",
+     "score": -1.64,
+     "level": "none",
+     "partial": false,
+     "wording": "better than usual (-1.6)",
+     "trend_text": "8h18",
+     "trend_score": -1.84,
+     "sustained": false
+    },
+    {
+     "metric": "stress_avg",
+     "label": "Stress",
+     "value": 30.0,
+     "text": "30",
+     "usual": 28.5,
+     "usual_text": "28",
+     "score": 0.29,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+0.3)",
+     "trend_text": "30",
+     "trend_score": 0.29,
+     "sustained": false
+    },
+    {
+     "metric": "body_battery_max",
+     "label": "Body Battery",
+     "value": 91.0,
+     "text": "91",
+     "usual": 77.0,
+     "usual_text": "77",
+     "score": -1.57,
+     "level": null,
+     "partial": false,
+     "wording": "better than usual (-1.6)",
+     "trend_text": "80",
+     "trend_score": -0.34,
+     "sustained": false
+    }
+   ],
+   "families": [
+    {
+     "label": "HRV and resting HR",
+     "level": "none"
+    },
+    {
+     "label": "Sleep",
+     "level": "none"
+    },
+    {
+     "label": "Stress",
+     "level": "none"
+    },
+    {
+     "label": "Check-in",
+     "level": "none"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "metrics": [
+    {
+     "metric": "hrv_last_night_avg",
+     "label": "HRV",
+     "value": 63.0,
+     "text": "63",
+     "usual": 55.0,
+     "usual_text": "55",
+     "score": -1.35,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-1.3)",
+     "trend_text": "56",
+     "trend_score": -0.27,
+     "sustained": false
+    },
+    {
+     "metric": "rhr_bpm",
+     "label": "Resting HR",
+     "value": 59.0,
+     "text": "59",
+     "usual": 57.0,
+     "usual_text": "57",
+     "score": 1.33,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+1.3)",
+     "trend_text": "56",
+     "trend_score": -0.67,
+     "sustained": false
+    },
+    {
+     "metric": "sleep_s",
+     "label": "Sleep",
+     "value": 29890.0,
+     "text": "8h18",
+     "usual": 26438.5,
+     "usual_text": "7h21",
+     "score": -1.51,
+     "level": "none",
+     "partial": false,
+     "wording": "better than usual (-1.5)",
+     "trend_text": "7h51",
+     "trend_score": -1.05,
+     "sustained": false
+    },
+    {
+     "metric": "stress_avg",
+     "label": "Stress",
+     "value": 30.0,
+     "text": "30",
+     "usual": 28.5,
+     "usual_text": "28",
+     "score": 0.29,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+0.3)",
+     "trend_text": "30",
+     "trend_score": 0.39,
+     "sustained": false
+    },
+    {
+     "metric": "body_battery_max",
+     "label": "Body Battery",
+     "value": 90.0,
+     "text": "90",
+     "usual": 76.5,
+     "usual_text": "76",
+     "score": -1.66,
+     "level": null,
+     "partial": false,
+     "wording": "better than usual (-1.7)",
+     "trend_text": "73",
+     "trend_score": 0.67,
+     "sustained": false
+    }
+   ],
+   "families": [
+    {
+     "label": "HRV and resting HR",
+     "level": "none"
+    },
+    {
+     "label": "Sleep",
+     "level": "none"
+    },
+    {
+     "label": "Stress",
+     "level": "none"
+    },
+    {
+     "label": "Check-in",
+     "level": "notable"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-28",
+   "metrics": [
+    {
+     "metric": "hrv_last_night_avg",
+     "label": "HRV",
+     "value": 47.0,
+     "text": "47",
+     "usual": 55.0,
+     "usual_text": "55",
+     "score": 1.35,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+1.3)",
+     "trend_text": "56",
+     "trend_score": -0.27,
+     "sustained": false
+    },
+    {
+     "metric": "rhr_bpm",
+     "label": "Resting HR",
+     "value": 56.0,
+     "text": "56",
+     "usual": 57.0,
+     "usual_text": "57",
+     "score": -0.67,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-0.7)",
+     "trend_text": "56",
+     "trend_score": -0.67,
+     "sustained": false
+    },
+    {
+     "metric": "sleep_s",
+     "label": "Sleep",
+     "value": 30667.0,
+     "text": "8h31",
+     "usual": 26438.5,
+     "usual_text": "7h21",
+     "score": -1.84,
+     "level": "none",
+     "partial": false,
+     "wording": "better than usual (-1.8)",
+     "trend_text": "7h42",
+     "trend_score": -0.84,
+     "sustained": false
+    },
+    {
+     "metric": "stress_avg",
+     "label": "Stress",
+     "value": 31.0,
+     "text": "31",
+     "usual": 28.5,
+     "usual_text": "28",
+     "score": 0.48,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+0.5)",
+     "trend_text": "29",
+     "trend_score": 0.17,
+     "sustained": false
+    },
+    {
+     "metric": "body_battery_max",
+     "label": "Body Battery",
+     "value": 66.0,
+     "text": "66",
+     "usual": 77.0,
+     "usual_text": "77",
+     "score": 1.48,
+     "level": null,
+     "partial": false,
+     "wording": "within your usual range (+1.5)",
+     "trend_text": "71",
+     "trend_score": 0.97,
+     "sustained": false
+    }
+   ],
+   "families": [
+    {
+     "label": "HRV and resting HR",
+     "level": "none"
+    },
+    {
+     "label": "Sleep",
+     "level": "none"
+    },
+    {
+     "label": "Stress",
+     "level": "none"
+    },
+    {
+     "label": "Check-in",
+     "level": "notable"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-27",
+   "metrics": [
+    {
+     "metric": "hrv_last_night_avg",
+     "label": "HRV",
+     "value": 52.0,
+     "text": "52",
+     "usual": 55.0,
+     "usual_text": "55",
+     "score": 0.4,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+0.4)",
+     "trend_text": "58",
+     "trend_score": -0.54,
+     "sustained": false
+    },
+    {
+     "metric": "rhr_bpm",
+     "label": "Resting HR",
+     "value": 55.0,
+     "text": "55",
+     "usual": 57.0,
+     "usual_text": "57",
+     "score": -1.33,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-1.3)",
+     "trend_text": "56",
+     "trend_score": -0.67,
+     "sustained": false
+    },
+    {
+     "metric": "sleep_s",
+     "label": "Sleep",
+     "value": 28282.0,
+     "text": "7h51",
+     "usual": 26438.5,
+     "usual_text": "7h21",
+     "score": -0.87,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-0.9)",
+     "trend_text": "7h39",
+     "trend_score": -0.71,
+     "sustained": false
+    },
+    {
+     "metric": "stress_avg",
+     "label": "Stress",
+     "value": 29.0,
+     "text": "29",
+     "usual": 28.0,
+     "usual_text": "28",
+     "score": 0.17,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+0.2)",
+     "trend_text": "29",
+     "trend_score": 0.17,
+     "sustained": false
+    },
+    {
+     "metric": "body_battery_max",
+     "label": "Body Battery",
+     "value": 81.0,
+     "text": "81",
+     "usual": 76.5,
+     "usual_text": "76",
+     "score": -0.55,
+     "level": null,
+     "partial": false,
+     "wording": "within your usual range (-0.6)",
+     "trend_text": "73",
+     "trend_score": 0.67,
+     "sustained": false
+    }
+   ],
+   "families": [
+    {
+     "label": "HRV and resting HR",
+     "level": "none"
+    },
+    {
+     "label": "Sleep",
+     "level": "none"
+    },
+    {
+     "label": "Stress",
+     "level": "none"
+    },
+    {
+     "label": "Check-in",
+     "level": "notable"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-26",
+   "metrics": [
+    {
+     "metric": "hrv_last_night_avg",
+     "label": "HRV",
+     "value": 67.0,
+     "text": "67",
+     "usual": 55.0,
+     "usual_text": "55",
+     "score": -2.02,
+     "level": "none",
+     "partial": false,
+     "wording": "better than usual (-2.0)",
+     "trend_text": "58",
+     "trend_score": -0.54,
+     "sustained": false
+    },
+    {
+     "metric": "rhr_bpm",
+     "label": "Resting HR",
+     "value": 59.0,
+     "text": "59",
+     "usual": 57.0,
+     "usual_text": "57",
+     "score": 1.33,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+1.3)",
+     "trend_text": "57",
+     "trend_score": 0.0,
+     "sustained": false
+    },
+    {
+     "metric": "sleep_s",
+     "label": "Sleep",
+     "value": 24834.0,
+     "text": "6h54",
+     "usual": 26438.5,
+     "usual_text": "7h21",
+     "score": 0.84,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+0.8)",
+     "trend_text": "7h39",
+     "trend_score": -0.77,
+     "sustained": false
+    },
+    {
+     "metric": "stress_avg",
+     "label": "Stress",
+     "value": 28.0,
+     "text": "28",
+     "usual": 28.5,
+     "usual_text": "28",
+     "score": -0.08,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-0.1)",
+     "trend_text": "28",
+     "trend_score": 0.0,
+     "sustained": false
+    },
+    {
+     "metric": "body_battery_max",
+     "label": "Body Battery",
+     "value": 80.0,
+     "text": "80",
+     "usual": 76.5,
+     "usual_text": "76",
+     "score": -0.43,
+     "level": null,
+     "partial": false,
+     "wording": "within your usual range (-0.4)",
+     "trend_text": "73",
+     "trend_score": 0.67,
+     "sustained": false
+    }
+   ],
+   "families": [
+    {
+     "label": "HRV and resting HR",
+     "level": "none"
+    },
+    {
+     "label": "Sleep",
+     "level": "none"
+    },
+    {
+     "label": "Stress",
+     "level": "none"
+    },
+    {
+     "label": "Check-in",
+     "level": "notable"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-25",
+   "metrics": [
+    {
+     "metric": "hrv_last_night_avg",
+     "label": "HRV",
+     "value": 56.0,
+     "text": "56",
+     "usual": 55.0,
+     "usual_text": "55",
+     "score": -0.13,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-0.1)",
+     "trend_text": "58",
+     "trend_score": -0.54,
+     "sustained": false
+    },
+    {
+     "metric": "rhr_bpm",
+     "label": "Resting HR",
+     "value": 55.0,
+     "text": "55",
+     "usual": 57.0,
+     "usual_text": "57",
+     "score": -1.33,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-1.3)",
+     "trend_text": "57",
+     "trend_score": 0.0,
+     "sustained": false
+    },
+    {
+     "metric": "sleep_s",
+     "label": "Sleep",
+     "value": 30485.0,
+     "text": "8h28",
+     "usual": 26137.0,
+     "usual_text": "7h16",
+     "score": -2.17,
+     "level": "none",
+     "partial": false,
+     "wording": "better than usual (-2.2)",
+     "trend_text": "7h39",
+     "trend_score": -0.73,
+     "sustained": false
+    },
+    {
+     "metric": "stress_avg",
+     "label": "Stress",
+     "value": 36.0,
+     "text": "36",
+     "usual": 28.5,
+     "usual_text": "28",
+     "score": 1.45,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+1.4)",
+     "trend_text": "29",
+     "trend_score": 0.17,
+     "sustained": false
+    },
+    {
+     "metric": "body_battery_max",
+     "label": "Body Battery",
+     "value": 70.0,
+     "text": "70",
+     "usual": 77.0,
+     "usual_text": "77",
+     "score": 0.94,
+     "level": null,
+     "partial": false,
+     "wording": "within your usual range (+0.9)",
+     "trend_text": "73",
+     "trend_score": 0.67,
+     "sustained": false
+    }
+   ],
+   "families": [
+    {
+     "label": "HRV and resting HR",
+     "level": "none"
+    },
+    {
+     "label": "Sleep",
+     "level": "none"
+    },
+    {
+     "label": "Stress",
+     "level": "none"
+    },
+    {
+     "label": "Check-in",
+     "level": "notable"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-24",
+   "metrics": [
+    {
+     "metric": "hrv_last_night_avg",
+     "label": "HRV",
+     "value": 58.0,
+     "text": "58",
+     "usual": 54.0,
+     "usual_text": "54",
+     "score": -0.54,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-0.5)",
+     "trend_text": "60",
+     "trend_score": -0.81,
+     "sustained": false
+    },
+    {
+     "metric": "rhr_bpm",
+     "label": "Resting HR",
+     "value": 57.0,
+     "text": "57",
+     "usual": 57.0,
+     "usual_text": "57",
+     "score": 0.0,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+0.0)",
+     "trend_text": "57",
+     "trend_score": 0.0,
+     "sustained": false
+    },
+    {
+     "metric": "sleep_s",
+     "label": "Sleep",
+     "value": 27519.0,
+     "text": "7h39",
+     "usual": 26137.0,
+     "usual_text": "7h16",
+     "score": -0.68,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-0.7)",
+     "trend_text": "7h24",
+     "trend_score": -0.24,
+     "sustained": false
+    },
+    {
+     "metric": "stress_avg",
+     "label": "Stress",
+     "value": 25.0,
+     "text": "25",
+     "usual": 28.5,
+     "usual_text": "28",
+     "score": -0.67,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-0.7)",
+     "trend_text": "29",
+     "trend_score": 0.29,
+     "sustained": false
+    },
+    {
+     "metric": "body_battery_max",
+     "label": "Body Battery",
+     "value": 73.0,
+     "text": "73",
+     "usual": 77.5,
+     "usual_text": "78",
+     "score": 0.61,
+     "level": null,
+     "partial": false,
+     "wording": "within your usual range (+0.6)",
+     "trend_text": "76",
+     "trend_score": 0.13,
+     "sustained": false
+    }
+   ],
+   "families": [
+    {
+     "label": "HRV and resting HR",
+     "level": "none"
+    },
+    {
+     "label": "Sleep",
+     "level": "none"
+    },
+    {
+     "label": "Stress",
+     "level": "none"
+    },
+    {
+     "label": "Check-in",
+     "level": "notable"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-23",
+   "metrics": [
+    {
+     "metric": "hrv_last_night_avg",
+     "label": "HRV",
+     "value": 55.0,
+     "text": "55",
+     "usual": 54.0,
+     "usual_text": "54",
+     "score": -0.13,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-0.1)",
+     "trend_text": "60",
+     "trend_score": -0.81,
+     "sustained": false
+    },
+    {
+     "metric": "rhr_bpm",
+     "label": "Resting HR",
+     "value": 56.0,
+     "text": "56",
+     "usual": 57.0,
+     "usual_text": "57",
+     "score": -0.67,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-0.7)",
+     "trend_text": "57",
+     "trend_score": 0.0,
+     "sustained": false
+    },
+    {
+     "metric": "sleep_s",
+     "label": "Sleep",
+     "value": 26623.0,
+     "text": "7h24",
+     "usual": 26137.0,
+     "usual_text": "7h16",
+     "score": -0.24,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-0.2)",
+     "trend_text": "7h24",
+     "trend_score": -0.25,
+     "sustained": false
+    },
+    {
+     "metric": "stress_avg",
+     "label": "Stress",
+     "value": 34.0,
+     "text": "34",
+     "usual": 28.0,
+     "usual_text": "28",
+     "score": 1.16,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (+1.2)",
+     "trend_text": "31",
+     "trend_score": 0.59,
+     "sustained": false
+    },
+    {
+     "metric": "body_battery_max",
+     "label": "Body Battery",
+     "value": 67.0,
+     "text": "67",
+     "usual": 77.5,
+     "usual_text": "78",
+     "score": 1.57,
+     "level": null,
+     "partial": false,
+     "wording": "within your usual range (+1.6)",
+     "trend_text": "78",
+     "trend_score": -0.13,
+     "sustained": false
+    }
+   ],
+   "families": [
+    {
+     "label": "HRV and resting HR",
+     "level": "none"
+    },
+    {
+     "label": "Sleep",
+     "level": "none"
+    },
+    {
+     "label": "Stress",
+     "level": "none"
+    },
+    {
+     "label": "Check-in",
+     "level": "notable"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-22",
+   "metrics": [
+    {
+     "metric": "hrv_last_night_avg",
+     "label": "HRV",
+     "value": 60.0,
+     "text": "60",
+     "usual": 54.0,
+     "usual_text": "54",
+     "score": -0.81,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-0.8)",
+     "trend_text": "60",
+     "trend_score": -0.81,
+     "sustained": false
+    },
+    {
+     "metric": "rhr_bpm",
+     "label": "Resting HR",
+     "value": 53.0,
+     "text": "53",
+     "usual": 57.0,
+     "usual_text": "57",
+     "score": -2.67,
+     "level": "none",
+     "partial": false,
+     "wording": "better than usual (-2.7)",
+     "trend_text": "57",
+     "trend_score": 0.0,
+     "sustained": false
+    },
+    {
+     "metric": "sleep_s",
+     "label": "Sleep",
+     "value": 27695.0,
+     "text": "7h42",
+     "usual": 26117.5,
+     "usual_text": "7h15",
+     "score": -0.84,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-0.8)",
+     "trend_text": "7h09",
+     "trend_score": 0.2,
+     "sustained": false
+    },
+    {
+     "metric": "stress_avg",
+     "label": "Stress",
+     "value": 27.0,
+     "text": "27",
+     "usual": 28.0,
+     "usual_text": "28",
+     "score": -0.17,
+     "level": "none",
+     "partial": false,
+     "wording": "within your usual range (-0.2)",
+     "trend_text": "29",
+     "trend_score": 0.17,
+     "sustained": false
+    },
+    {
+     "metric": "body_battery_max",
+     "label": "Body Battery",
+     "value": 71.0,
+     "text": "71",
+     "usual": 77.5,
+     "usual_text": "78",
+     "score": 0.97,
+     "level": null,
+     "partial": false,
+     "wording": "within your usual range (+1.0)",
+     "trend_text": "78",
+     "trend_score": -0.13,
+     "sustained": false
+    }
+   ],
+   "families": [
+    {
+     "label": "HRV and resting HR",
+     "level": "none"
+    },
+    {
+     "label": "Sleep",
+     "level": "none"
+    },
+    {
+     "label": "Stress",
+     "level": "none"
+    },
+    {
+     "label": "Check-in",
+     "level": "notable"
+    }
+   ]
+  }
+ ],
+ "footer": "Seen together in your data; this does not show what caused it. Scores compare a value with your own recent normal. They do not say whether tiredness is physical or mental, and they are not medical advice.",
+ "cards": [
+  {
+   "date": "2026-11-04",
+   "made_at": "2026-11-04T07:12:00+01:00",
+   "rules_version": 2,
+   "cutoffs": [
+    {
+     "answer": "recovery",
+     "label": "recovery",
+     "low": 3,
+     "high": null
+    },
+    {
+     "answer": "sleep_quality",
+     "label": "sleep quality",
+     "low": 2,
+     "high": null
+    },
+    {
+     "answer": "fatigue",
+     "label": "fatigue",
+     "low": null,
+     "high": 4
+    },
+    {
+     "answer": "soreness",
+     "label": "soreness",
+     "low": null,
+     "high": 4
+    },
+    {
+     "answer": "stress",
+     "label": "life stress",
+     "low": null,
+     "high": 4
+    }
+   ],
+   "running": {
+    "heads_up": "Heads-up: a run longer than 156 min or 24 km would be more than 10 % above your longest in the last 30 days (143 min, 22 km).",
+    "week_easy": false,
+    "easy_answers": 2,
+    "lines": [
+     {
+      "outcome": "no_training",
+      "text": "No training today, and the rest of this week easy (your check-in: illness below the neck or fever)."
+     },
+     {
+      "outcome": "no_running",
+      "text": "No running today (your check-in: an injury prevents running)."
+     },
+     {
+      "outcome": "easy_illness",
+      "text": "Easy only, if you train: if Garmin suggests intervals, tempo, threshold or a long run, run \"Easy (HR cap)\" for at most the same time (your check-in: illness above the neck)."
+     },
+     {
+      "outcome": "easy_injury",
+      "text": "Easy runs only: if Garmin suggests intervals, tempo or threshold, run \"Easy (HR cap)\" for the same time (your check-in: an injury limits running)."
+     },
+     {
+      "outcome": "easy_answers",
+      "text": "Easy runs only: if Garmin suggests intervals, tempo or threshold, run \"Easy (HR cap)\" for the same time (your check-in: {answers})."
+     },
+     {
+      "outcome": "no_check_in",
+      "text": "Garmin's suggestion as is. No check-in for this day, so the app cannot see illness or injury."
+     },
+     {
+      "outcome": "one_answer",
+      "text": "Garmin's suggestion as is. Noted from your check-in: {answers}."
+     },
+     {
+      "outcome": "as_is",
+      "text": "Garmin's suggestion as is: nothing in your check-in changes it."
+     }
+    ]
+   },
+   "climbing": {
+    "text": "If Garmin suggests a base or long run: take it on hills with \"Hills (HR cap)\", so the effort stays where Garmin put it. This week 36 m of 470 m (target: your 370 m average + 100 m).",
+    "quiet": "No hill suggestion today: running is easy only or off. This week 36 m of 470 m."
+   },
+   "strength": {
+    "none": null,
+    "base": 2,
+    "parts": [
+     "Garmin's phase: base, nothing recorded yet: 0",
+     "running up: load 275 (3h14) in the last 7 days against 176 (2h05) a week in the 3 weeks before: 1",
+     "check-ins: 5 of the last 7 past a cut-off: 1"
+    ],
+    "answer": 1,
+    "illness": 1,
+    "illness_label": "illness above the neck",
+    "injury": 2,
+    "injury_part": "your check-in: an injury limits strength training: 2",
+    "check_in_part": "your check-in: {answers}: {steps}",
+    "levels": [
+     "As MacroFactor plans.",
+     "1 set fewer per exercise than MacroFactor plans (at least 1 set), none to failure: stop 1–2 reps short.",
+     "{steps} sets fewer per exercise than MacroFactor plans (at least 1 set), none to failure: stop 1–2 reps short."
+    ],
+    "none_lines": [
+     {
+      "outcome": "illness",
+      "text": "No strength training today (your check-in: illness below the neck or fever)."
+     },
+     {
+      "outcome": "injury",
+      "text": "No strength training today (your check-in: an injury prevents strength training)."
+     }
+    ],
+    "leg_rule": "Leg exercises: 1 set if Garmin shows a long or hard run tomorrow, or you ran one yesterday."
+   },
+   "info": [
+    "MacroFactor workouts exported up to 26 Oct (9 days before this card): later sets are not known here."
+   ],
+   "footer": [
+    "Rules on facts Garmin and MacroFactor can't see. The amounts are judgement; `coach referee evaluate` on the PC checks them against your next-day answers.",
+    "Not medical advice: for an injury or illness, a clinician's advice comes first."
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "made_at": "2026-11-04T07:12:00+01:00",
+   "rules_version": 4,
+   "cutoffs": [
+    {
+     "answer": "recovery",
+     "label": "recovery",
+     "low": 3,
+     "high": null
+    },
+    {
+     "answer": "sleep_quality",
+     "label": "sleep quality",
+     "low": 2,
+     "high": null
+    },
+    {
+     "answer": "fatigue",
+     "label": "fatigue",
+     "low": null,
+     "high": 4
+    },
+    {
+     "answer": "soreness",
+     "label": "soreness",
+     "low": null,
+     "high": 4
+    },
+    {
+     "answer": "stress",
+     "label": "life stress",
+     "low": null,
+     "high": 4
+    }
+   ],
+   "running": {
+    "heads_up": "Heads-up: a run longer than 156 min or 24 km would be more than 10 % above your longest in the last 30 days (143 min, 22 km).",
+    "week_easy": false,
+    "easy_answers": 2,
+    "lines": [
+     {
+      "outcome": "no_training",
+      "text": "No training today, and the rest of this week easy (your check-in: illness below the neck or fever)."
+     },
+     {
+      "outcome": "no_running",
+      "text": "No running today (your check-in: an injury prevents running)."
+     },
+     {
+      "outcome": "easy_illness",
+      "text": "Easy only, if you train: if Garmin suggests intervals, tempo, threshold or a long run, run \"Easy (HR cap)\" for at most the same time (your check-in: illness above the neck)."
+     },
+     {
+      "outcome": "easy_injury",
+      "text": "Easy runs only: if Garmin suggests intervals, tempo or threshold, run \"Easy (HR cap)\" for the same time (your check-in: an injury limits running)."
+     },
+     {
+      "outcome": "easy_answers",
+      "text": "Easy runs only: if Garmin suggests intervals, tempo or threshold, run \"Easy (HR cap)\" for the same time (your check-in: {answers})."
+     },
+     {
+      "outcome": "no_check_in",
+      "text": "Garmin's suggestion as is. No check-in for this day, so the app cannot see illness or injury."
+     },
+     {
+      "outcome": "one_answer",
+      "text": "Garmin's suggestion as is. Noted from your check-in: {answers}."
+     },
+     {
+      "outcome": "as_is",
+      "text": "Garmin's suggestion as is: nothing in your check-in changes it."
+     }
+    ]
+   },
+   "climbing": {
+    "text": "If Garmin suggests a base or long run: take it on hills with \"Hills (HR cap)\", so the effort stays where Garmin put it. This week 76 m of 470 m (target: your 370 m average + 100 m). Far behind: a weekend hike counts too.",
+    "quiet": "No hill suggestion today: running is easy only or off. This week 76 m of 470 m."
+   },
+   "strength": {
+    "none": null,
+    "base": 2,
+    "parts": [
+     "Garmin's phase: base, nothing recorded yet: 0",
+     "running up: load 309 (3h44) in the last 7 days against 176 (2h05) a week in the 3 weeks before: 1",
+     "check-ins: 5 of the last 7 past a cut-off: 1"
+    ],
+    "answer": 1,
+    "illness": 1,
+    "illness_label": "illness above the neck",
+    "injury": 2,
+    "injury_part": "your check-in: an injury limits strength training: 2",
+    "check_in_part": "your check-in: {answers}: {steps}",
+    "levels": [
+     "As MacroFactor plans.",
+     "1 set fewer per exercise than MacroFactor plans (at least 1 set), none to failure: stop 1–2 reps short.",
+     "{steps} sets fewer per exercise than MacroFactor plans (at least 1 set), none to failure: stop 1–2 reps short."
+    ],
+    "none_lines": [
+     {
+      "outcome": "illness",
+      "text": "No strength training today (your check-in: illness below the neck or fever)."
+     },
+     {
+      "outcome": "injury",
+      "text": "No strength training today (your check-in: an injury prevents strength training)."
+     }
+    ],
+    "leg_rule": "Leg lifts at the floor after a long or hard run yesterday, or before one on Garmin's plan tomorrow: the Strength tab asks.",
+    "planner": {
+     "session": "X",
+     "poor_steps": 1,
+     "poor_part": "a made-up planner step: 1",
+     "rung_starts": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "floor_part": "no rest day since the last session: the floor (cap, judgement)",
+     "lines": [
+      "Session X, rung 0: as planned.",
+      "Session X, rung 1: a little lighter.",
+      "Session X, rung 2: lighter.",
+      "Session X, rung 3: much lighter.",
+      "Session X, rung 4: the lightest version (the floor)."
+     ],
+     "micro": [
+      "Micro-session: on the Strength tab, 10 minutes or less at the easy letter.",
+      "Micro-session: mobility only (rung 3 or more, or your illness or injury answer)."
+     ]
+    }
+   },
+   "info": [],
+   "footer": [
+    "Rules on facts Garmin and the strength plan can't see. The amounts are judgement; `coach referee evaluate` on the PC checks them against your next-day answers.",
+    "Not medical advice: for an injury or illness, a clinician's advice comes first."
+   ]
+  }
+ ],
+ "strength": {
+  "schema": 1,
+  "mode": "practice",
+  "made_at": "2026-11-04T07:00:00+01:00",
+  "plan": "made-up",
+  "session_mode": "live",
+  "rules_version": 7,
+  "rules_date": "2026-01-15",
+  "letters": [
+   {
+    "letter": "easy",
+    "label": "low",
+    "text": "plenty left (made up)"
+   },
+   {
+    "letter": "middle",
+    "label": "mid",
+    "text": "a little left (made up)"
+   },
+   {
+    "letter": "hard",
+    "label": "top",
+    "text": "nothing left (made up)"
+   }
+  ],
+  "next": "X",
+  "sessions": [
+   {
+    "session": "X",
+    "due": "2026-11-04",
+    "lifts": [
+     0,
+     1
+    ]
+   },
+   {
+    "session": "Y",
+    "due": "2026-11-06",
+    "lifts": [
+     2,
+     3
+    ]
+   },
+   {
+    "session": "Z",
+    "due": "2026-11-08",
+    "lifts": [
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "lifts": [
+   {
+    "lift": "Lift One",
+    "tier": 1,
+    "region": "lower",
+    "lower": true,
+    "added_load": false,
+    "increment": 2.5,
+    "kg": 80.0,
+    "phase": "accumulating",
+    "estimate": false,
+    "reentry": false,
+    "rest": [
+     100,
+     150
+    ],
+    "letter": "middle",
+    "reps": 5,
+    "rm_rest": [
+     200,
+     260
+    ],
+    "branches": [
+     {
+      "letter": "easy",
+      "kind": "twos",
+      "reps": 2,
+      "goal": 4,
+      "cap": 5
+     },
+     {
+      "letter": "middle",
+      "kind": "ones",
+      "reps": 1,
+      "goal": 5,
+      "cap": 6
+     },
+     {
+      "letter": "hard",
+      "kind": "ones",
+      "reps": 1,
+      "goal": 5,
+      "cap": 6
+     }
+    ],
+    "gap_easy_from": "2026-11-10",
+    "gap_lighter_from": "2026-11-24",
+    "lighter_kg": 77.5,
+    "phase_text": "accumulating since 2026-10-27",
+    "reasons": [
+     "last time: one more rep on the RM"
+    ],
+    "session": "X",
+    "warmup": [
+     [
+      22.5,
+      6
+     ],
+     [
+      42.5,
+      4
+     ],
+     [
+      62.5,
+      2
+     ]
+    ],
+    "lighter_warmup": [
+     [
+      22.5,
+      6
+     ],
+     [
+      42.5,
+      4
+     ],
+     [
+      60.0,
+      2
+     ]
+    ]
+   },
+   {
+    "lift": "Lift Two",
+    "tier": 2,
+    "region": "upper",
+    "lower": false,
+    "added_load": false,
+    "increment": 2.5,
+    "kg": 50.0,
+    "phase": "accumulating",
+    "estimate": false,
+    "reentry": false,
+    "rest": [
+     80,
+     110
+    ],
+    "letter": "middle",
+    "reps": 8,
+    "rm_rest": [
+     150,
+     200
+    ],
+    "branches": [
+     {
+      "letter": "easy",
+      "kind": "most",
+      "reps": 6,
+      "goal": 3,
+      "cap": 4
+     },
+     {
+      "letter": "middle",
+      "kind": "part",
+      "reps": 3,
+      "goal": 5,
+      "cap": 6
+     },
+     {
+      "letter": "hard",
+      "kind": "short",
+      "reps": 2,
+      "goal": 5,
+      "cap": 6
+     }
+    ],
+    "gap_easy_from": "2026-11-10",
+    "gap_lighter_from": "2026-11-24",
+    "lighter_kg": 47.5,
+    "phase_text": "accumulating since 2026-10-27",
+    "reasons": [
+     "last time: the same plan"
+    ],
+    "session": "X",
+    "warmup": [
+     [
+      15.0,
+      6
+     ],
+     [
+      27.5,
+      4
+     ],
+     [
+      40.0,
+      2
+     ]
+    ],
+    "lighter_warmup": [
+     [
+      15.0,
+      6
+     ],
+     [
+      25.0,
+      4
+     ],
+     [
+      37.5,
+      2
+     ]
+    ]
+   },
+   {
+    "lift": "Lift Four",
+    "tier": 1,
+    "region": "upper",
+    "lower": false,
+    "added_load": false,
+    "increment": 2.5,
+    "kg": 60.0,
+    "phase": "accumulating",
+    "estimate": false,
+    "reentry": false,
+    "rest": [
+     100,
+     150
+    ],
+    "letter": "middle",
+    "reps": 5,
+    "rm_rest": [
+     200,
+     260
+    ],
+    "branches": [
+     {
+      "letter": "easy",
+      "kind": "twos",
+      "reps": 2,
+      "goal": 4,
+      "cap": 5
+     },
+     {
+      "letter": "middle",
+      "kind": "ones",
+      "reps": 1,
+      "goal": 5,
+      "cap": 6
+     },
+     {
+      "letter": "hard",
+      "kind": "ones",
+      "reps": 1,
+      "goal": 5,
+      "cap": 6
+     }
+    ],
+    "gap_easy_from": "2026-11-12",
+    "gap_lighter_from": "2026-11-26",
+    "lighter_kg": 57.5,
+    "phase_text": "accumulating since 2026-10-29",
+    "reasons": [
+     "last time: one more rep on the RM"
+    ],
+    "session": "Y",
+    "warmup": [
+     [
+      22.5,
+      5
+     ],
+     [
+      40.0,
+      2
+     ]
+    ],
+    "lighter_warmup": [
+     [
+      22.5,
+      5
+     ],
+     [
+      40.0,
+      2
+     ]
+    ]
+   },
+   {
+    "lift": "Lift Five",
+    "tier": 2,
+    "region": "lower",
+    "lower": true,
+    "added_load": false,
+    "increment": 5.0,
+    "kg": 90.0,
+    "phase": "accumulating",
+    "estimate": false,
+    "reentry": false,
+    "rest": [
+     80,
+     110
+    ],
+    "letter": "middle",
+    "reps": 8,
+    "rm_rest": [
+     150,
+     200
+    ],
+    "branches": [
+     {
+      "letter": "easy",
+      "kind": "most",
+      "reps": 6,
+      "goal": 3,
+      "cap": 4
+     },
+     {
+      "letter": "middle",
+      "kind": "part",
+      "reps": 3,
+      "goal": 5,
+      "cap": 6
+     },
+     {
+      "letter": "hard",
+      "kind": "short",
+      "reps": 2,
+      "goal": 5,
+      "cap": 6
+     }
+    ],
+    "gap_easy_from": "2026-11-12",
+    "gap_lighter_from": "2026-11-26",
+    "lighter_kg": 85.0,
+    "phase_text": "accumulating since 2026-10-29",
+    "reasons": [
+     "last time: the same plan"
+    ],
+    "session": "Y",
+    "warmup": [
+     [
+      25.0,
+      6
+     ],
+     [
+      45.0,
+      4
+     ],
+     [
+      70.0,
+      2
+     ]
+    ],
+    "lighter_warmup": [
+     [
+      25.0,
+      6
+     ],
+     [
+      45.0,
+      4
+     ],
+     [
+      65.0,
+      2
+     ]
+    ]
+   },
+   {
+    "lift": "Lift Seven",
+    "tier": 1,
+    "region": "lower",
+    "lower": true,
+    "added_load": false,
+    "increment": 2.5,
+    "kg": 100.0,
+    "phase": "accumulating",
+    "estimate": false,
+    "reentry": false,
+    "rest": [
+     100,
+     150
+    ],
+    "letter": "middle",
+    "reps": 5,
+    "rm_rest": [
+     200,
+     260
+    ],
+    "branches": [
+     {
+      "letter": "easy",
+      "kind": "twos",
+      "reps": 2,
+      "goal": 4,
+      "cap": 5
+     },
+     {
+      "letter": "middle",
+      "kind": "ones",
+      "reps": 1,
+      "goal": 5,
+      "cap": 6
+     },
+     {
+      "letter": "hard",
+      "kind": "ones",
+      "reps": 1,
+      "goal": 5,
+      "cap": 6
+     }
+    ],
+    "gap_easy_from": "2026-11-14",
+    "gap_lighter_from": "2026-11-28",
+    "lighter_kg": 97.5,
+    "phase_text": "accumulating since 2026-10-31",
+    "reasons": [
+     "last time: one more rep on the RM"
+    ],
+    "session": "Z",
+    "warmup": [
+     [
+      30.0,
+      6
+     ],
+     [
+      55.0,
+      4
+     ],
+     [
+      80.0,
+      2
+     ]
+    ],
+    "lighter_warmup": [
+     [
+      27.5,
+      6
+     ],
+     [
+      52.5,
+      4
+     ],
+     [
+      77.5,
+      2
+     ]
+    ]
+   },
+   {
+    "lift": "Lift Eight",
+    "tier": 2,
+    "region": "upper",
+    "lower": false,
+    "added_load": true,
+    "increment": 2.5,
+    "kg": 10.0,
+    "phase": "accumulating",
+    "estimate": false,
+    "reentry": false,
+    "rest": [
+     80,
+     110
+    ],
+    "letter": "middle",
+    "reps": 8,
+    "rm_rest": [
+     150,
+     200
+    ],
+    "branches": [
+     {
+      "letter": "easy",
+      "kind": "most",
+      "reps": 6,
+      "goal": 3,
+      "cap": 4
+     },
+     {
+      "letter": "middle",
+      "kind": "part",
+      "reps": 3,
+      "goal": 5,
+      "cap": 6
+     },
+     {
+      "letter": "hard",
+      "kind": "short",
+      "reps": 2,
+      "goal": 5,
+      "cap": 6
+     }
+    ],
+    "gap_easy_from": "2026-11-14",
+    "gap_lighter_from": "2026-11-28",
+    "lighter_kg": 7.5,
+    "phase_text": "accumulating since 2026-10-31",
+    "reasons": [
+     "last time: the same plan"
+    ],
+    "session": "Z",
+    "warmup": [],
+    "lighter_warmup": []
+   },
+   {
+    "lift": "Lift Nine",
+    "tier": 3,
+    "region": "other",
+    "lower": false,
+    "added_load": false,
+    "increment": 1.0,
+    "kg": 10.0,
+    "phase": "accumulating",
+    "estimate": false,
+    "reentry": false,
+    "rest": [
+     40,
+     70
+    ],
+    "letter": "middle",
+    "range": [
+     9,
+     13
+    ],
+    "sets": 2,
+    "gap_easy_from": "2026-11-14",
+    "gap_lighter_from": "2026-11-28",
+    "lighter_kg": 9.0,
+    "phase_text": "accumulating since 2026-10-31",
+    "reasons": [
+     "last time: the same plan"
+    ],
+    "session": "Z",
+    "warmup": [],
+    "lighter_warmup": []
+   }
+  ],
+  "poor_steps": 0,
+  "poor_part": null,
+  "recent": [
+   "2026-10-27",
+   "2026-10-29",
+   "2026-10-31"
+  ],
+  "seen": [
+   "00000000-0000-4000-8000-000000000001",
+   "00000000-0000-4000-8000-000000000002",
+   "00000000-0000-4000-8000-000000000003"
+  ],
+  "log_until": "2026-10-31T18:00:00Z",
+  "dose": {
+   "answer": 1,
+   "illness": 1,
+   "illness_label": "illness above the neck",
+   "injury": 2,
+   "injury_part": "your check-in: an injury limits strength training: 2",
+   "check_in_part": "your check-in: {answers}: {steps}",
+   "levels": [
+    "As MacroFactor plans.",
+    "1 set fewer per exercise than MacroFactor plans (at least 1 set), none to failure: stop 1–2 reps short.",
+    "{steps} sets fewer per exercise than MacroFactor plans (at least 1 set), none to failure: stop 1–2 reps short."
+   ],
+   "none_lines": [
+    {
+     "outcome": "illness",
+     "text": "No strength training today (your check-in: illness below the neck or fever)."
+    },
+    {
+     "outcome": "injury",
+     "text": "No strength training today (your check-in: an injury prevents strength training)."
+    }
+   ],
+   "leg_rule": "Leg exercises: 1 set if Garmin shows a long or hard run tomorrow, or you ran one yesterday."
+  },
+  "days": [
+   {
+    "date": "2026-11-04",
+    "card": true,
+    "none": null,
+    "base": 0,
+    "parts": []
+   }
+  ],
+  "cutoffs": [
+   {
+    "answer": "recovery",
+    "label": "recovery",
+    "low": 3,
+    "high": null
+   },
+   {
+    "answer": "sleep_quality",
+    "label": "sleep quality",
+    "low": 2,
+    "high": null
+   },
+   {
+    "answer": "fatigue",
+    "label": "fatigue",
+    "low": null,
+    "high": 4
+   },
+   {
+    "answer": "soreness",
+    "label": "soreness",
+    "low": null,
+    "high": 4
+   },
+   {
+    "answer": "stress",
+    "label": "life stress",
+    "low": null,
+    "high": 4
+   }
+  ],
+  "context": {
+   "stops_lowest": "middle",
+   "rest_bounds_extra": true,
+   "adjust_order": [
+    "fewer_reps",
+    "longer_rest",
+    "lighter"
+   ],
+   "extra_rest_s": 45,
+   "harder_rest_top": true,
+   "harder_shift_letter": true,
+   "harder_cap_at_goal": true,
+   "rung_starts": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "heavy_warm_up": true,
+   "heavy_warm_up_steps": 1,
+   "max_sessions_7d": 3,
+   "min_rest_days": 1,
+   "kinds": [
+    {
+     "kind": "ones",
+     "label": "ones",
+     "stop_from": "target"
+    },
+    {
+     "kind": "twos",
+     "label": "twos",
+     "stop_from": "target"
+    },
+    {
+     "kind": "part",
+     "label": "part sets",
+     "stop_from": "actual"
+    },
+    {
+     "kind": "most",
+     "label": "most sets",
+     "stop_from": "actual"
+    },
+    {
+     "kind": "band",
+     "label": "band sets",
+     "stop_from": "actual"
+    },
+    {
+     "kind": "short",
+     "label": "short part sets",
+     "stop_from": "actual"
+    }
+   ],
+   "missed": [
+    {
+     "tier": 1,
+     "rm": 1,
+     "letter": "easy",
+     "kind": "ones",
+     "reps": 1,
+     "goal": 2
+    },
+    {
+     "tier": 1,
+     "rm": 1,
+     "letter": "middle",
+     "kind": "ones",
+     "reps": 1,
+     "goal": 2
+    },
+    {
+     "tier": 1,
+     "rm": 1,
+     "letter": "hard",
+     "kind": "ones",
+     "reps": 1,
+     "goal": 2
+    },
+    {
+     "tier": 1,
+     "rm": 2,
+     "letter": "easy",
+     "kind": "ones",
+     "reps": 1,
+     "goal": 2
+    },
+    {
+     "tier": 1,
+     "rm": 2,
+     "letter": "middle",
+     "kind": "ones",
+     "reps": 1,
+     "goal": 2
+    },
+    {
+     "tier": 1,
+     "rm": 2,
+     "letter": "hard",
+     "kind": "ones",
+     "reps": 1,
+     "goal": 2
+    },
+    {
+     "tier": 1,
+     "rm": 3,
+     "letter": "easy",
+     "kind": "twos",
+     "reps": 2,
+     "goal": 3
+    },
+    {
+     "tier": 1,
+     "rm": 3,
+     "letter": "middle",
+     "kind": "ones",
+     "reps": 1,
+     "goal": 3
+    },
+    {
+     "tier": 1,
+     "rm": 3,
+     "letter": "hard",
+     "kind": "ones",
+     "reps": 1,
+     "goal": 3
+    },
+    {
+     "tier": 1,
+     "rm": 4,
+     "letter": "easy",
+     "kind": "twos",
+     "reps": 2,
+     "goal": 3
+    },
+    {
+     "tier": 1,
+     "rm": 4,
+     "letter": "middle",
+     "kind": "ones",
+     "reps": 1,
+     "goal": 4
+    },
+    {
+     "tier": 1,
+     "rm": 4,
+     "letter": "hard",
+     "kind": "ones",
+     "reps": 1,
+     "goal": 4
+    },
+    {
+     "tier": 1,
+     "rm": 5,
+     "letter": "easy",
+     "kind": "twos",
+     "reps": 2,
+     "goal": 4
+    },
+    {
+     "tier": 1,
+     "rm": 5,
+     "letter": "middle",
+     "kind": "ones",
+     "reps": 1,
+     "goal": 5
+    },
+    {
+     "tier": 1,
+     "rm": 5,
+     "letter": "hard",
+     "kind": "ones",
+     "reps": 1,
+     "goal": 5
+    },
+    {
+     "tier": 2,
+     "rm": 3,
+     "letter": "easy",
+     "kind": "most",
+     "reps": 2,
+     "goal": 3
+    },
+    {
+     "tier": 2,
+     "rm": 3,
+     "letter": "middle",
+     "kind": "part",
+     "reps": 1,
+     "goal": 5
+    },
+    {
+     "tier": 2,
+     "rm": 3,
+     "letter": "hard",
+     "kind": "ones",
+     "reps": 1,
+     "goal": 3
+    },
+    {
+     "tier": 2,
+     "rm": 4,
+     "letter": "easy",
+     "kind": "most",
+     "reps": 3,
+     "goal": 3
+    },
+    {
+     "tier": 2,
+     "rm": 4,
+     "letter": "middle",
+     "kind": "part",
+     "reps": 2,
+     "goal": 5
+    },
+    {
+     "tier": 2,
+     "rm": 4,
+     "letter": "hard",
+     "kind": "ones",
+     "reps": 1,
+     "goal": 4
+    },
+    {
+     "tier": 2,
+     "rm": 5,
+     "letter": "easy",
+     "kind": "most",
+     "reps": 4,
+     "goal": 3
+    },
+    {
+     "tier": 2,
+     "rm": 5,
+     "letter": "middle",
+     "kind": "part",
+     "reps": 2,
+     "goal": 5
+    },
+    {
+     "tier": 2,
+     "rm": 5,
+     "letter": "hard",
+     "kind": "ones",
+     "reps": 1,
+     "goal": 5
+    },
+    {
+     "tier": 2,
+     "rm": 6,
+     "letter": "easy",
+     "kind": "most",
+     "reps": 4,
+     "goal": 3
+    },
+    {
+     "tier": 2,
+     "rm": 6,
+     "letter": "middle",
+     "kind": "part",
+     "reps": 2,
+     "goal": 5
+    },
+    {
+     "tier": 2,
+     "rm": 6,
+     "letter": "hard",
+     "kind": "short",
+     "reps": 1,
+     "goal": 5
+    },
+    {
+     "tier": 2,
+     "rm": 7,
+     "letter": "easy",
+     "kind": "most",
+     "reps": 5,
+     "goal": 3
+    },
+    {
+     "tier": 2,
+     "rm": 7,
+     "letter": "middle",
+     "kind": "part",
+     "reps": 3,
+     "goal": 5
+    },
+    {
+     "tier": 2,
+     "rm": 7,
+     "letter": "hard",
+     "kind": "short",
+     "reps": 2,
+     "goal": 5
+    },
+    {
+     "tier": 2,
+     "rm": 8,
+     "letter": "easy",
+     "kind": "most",
+     "reps": 6,
+     "goal": 3
+    },
+    {
+     "tier": 2,
+     "rm": 8,
+     "letter": "middle",
+     "kind": "part",
+     "reps": 3,
+     "goal": 5
+    },
+    {
+     "tier": 2,
+     "rm": 8,
+     "letter": "hard",
+     "kind": "short",
+     "reps": 2,
+     "goal": 5
+    },
+    {
+     "tier": 2,
+     "rm": 9,
+     "letter": "easy",
+     "kind": "most",
+     "reps": 6,
+     "goal": 3
+    },
+    {
+     "tier": 2,
+     "rm": 9,
+     "letter": "middle",
+     "kind": "part",
+     "reps": 4,
+     "goal": 5
+    },
+    {
+     "tier": 2,
+     "rm": 9,
+     "letter": "hard",
+     "kind": "short",
+     "reps": 3,
+     "goal": 5
+    },
+    {
+     "tier": 2,
+     "rm": 10,
+     "letter": "easy",
+     "kind": "most",
+     "reps": 7,
+     "goal": 3
+    },
+    {
+     "tier": 2,
+     "rm": 10,
+     "letter": "middle",
+     "kind": "part",
+     "reps": 4,
+     "goal": 5
+    },
+    {
+     "tier": 2,
+     "rm": 10,
+     "letter": "hard",
+     "kind": "short",
+     "reps": 3,
+     "goal": 5
+    },
+    {
+     "tier": 2,
+     "rm": 11,
+     "letter": "easy",
+     "kind": "most",
+     "reps": 8,
+     "goal": 3
+    },
+    {
+     "tier": 2,
+     "rm": 11,
+     "letter": "middle",
+     "kind": "part",
+     "reps": 4,
+     "goal": 5
+    },
+    {
+     "tier": 2,
+     "rm": 11,
+     "letter": "hard",
+     "kind": "short",
+     "reps": 3,
+     "goal": 5
+    },
+    {
+     "tier": 2,
+     "rm": 12,
+     "letter": "easy",
+     "kind": "most",
+     "reps": 8,
+     "goal": 3
+    },
+    {
+     "tier": 2,
+     "rm": 12,
+     "letter": "middle",
+     "kind": "part",
+     "reps": 5,
+     "goal": 5
+    },
+    {
+     "tier": 2,
+     "rm": 12,
+     "letter": "hard",
+     "kind": "short",
+     "reps": 4,
+     "goal": 5
+    }
+   ]
+  },
+  "problems": [],
+  "micro": {
+   "schema": 1,
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "start": "2026-11-04",
+   "start_weeks": 3,
+   "items_max": 2,
+   "share": 70,
+   "practice_sets": 3,
+   "practice_reps": 2,
+   "moved_sets": 2,
+   "timing": {
+    "budget_s": 600,
+    "rep_s": 3,
+    "setup_s": 20,
+    "rest_s": 45,
+    "warm_up_s": 30,
+    "change_s": 30,
+    "between_s": 30
+   },
+   "week": "2026-11-02",
+   "seen": [
+    "00000000-0000-4000-9000-000000000001",
+    "00000000-0000-4000-9000-000000000002"
+   ],
+   "log_until": "2026-11-03T11:50:00Z",
+   "texts": {
+    "title": "Micro-session (10 min)",
+    "easy": "Every set at the easy letter (2 or more reps left): no RM, nothing harder. A set harder than easy ends that item.",
+    "not_today": "No micro-session today: they are offered on {days}.",
+    "no_items": "No micro item fits today's rules (the leg rule, a main session's lifts, the time).",
+    "mobility": "Mobility only today: {why}.",
+    "why_rung": "the day's dose is at rung {rung}",
+    "why_illness": "your check-in: illness above the neck",
+    "why_injury": "your check-in: an injury limits strength training",
+    "leg_yes": "your answer: a long or hard run yesterday or tomorrow: no lower-body item today",
+    "start_small": "One item a day until {date} (start small, then {items}).",
+    "practice_easy": "{share} % of {kg}, your latest weight at the easy letter",
+    "practice_plan": "{share} % of {kg}, the lift's planned weight (no weight at the easy letter logged yet)",
+    "lighter": "lighter, with fewer warm-up sets, to fit the {minutes} minutes",
+    "moved": "{owed} of this week's {weekly} sets still to do (moved from session {session})",
+    "no_kg": "No weight yet: choose one you can lift at the easy letter, and enter it under Edit.",
+    "speed": "Bar speed?",
+    "speeds": [
+     {
+      "speed": "fast",
+      "label": "fast"
+     },
+     {
+      "speed": "usual",
+      "label": "as usual"
+     },
+     {
+      "speed": "slow",
+      "label": "slow"
+     }
+    ],
+    "done": "Done as planned",
+    "edit": "Edit",
+    "time_up": "Time is up: the micro-session ends here. Log what you did.",
+    "judgement": "The timing model, the share, the item order and the load estimate are the app's judgement (D109)."
+   }
+  },
+  "micro_items": [
+   {
+    "item": "Lift Three",
+    "kind": "move",
+    "lift": "Lift Three",
+    "session": "X",
+    "region": "upper",
+    "last": "2026-11-02",
+    "kg": 20.0,
+    "reps": 9,
+    "range": [
+     9,
+     13
+    ],
+    "weekly": 2,
+    "owed": 0
+   },
+   {
+    "item": "Lift Six",
+    "kind": "move",
+    "lift": "Lift Six",
+    "session": "Y",
+    "region": "lower",
+    "last": null,
+    "kg": 28.0,
+    "reps": 13,
+    "range": [
+     13,
+     17
+    ],
+    "weekly": 2,
+    "owed": 2
+   },
+   {
+    "item": "Item Up",
+    "kind": "add",
+    "region": "upper",
+    "last": "2026-11-03",
+    "kg": 6.0,
+    "reps": 12,
+    "range": [
+     12,
+     20
+    ],
+    "count": 2
+   },
+   {
+    "item": "Item Low",
+    "kind": "add",
+    "region": "lower",
+    "last": null,
+    "kg": 10.0,
+    "reps": 10,
+    "range": [
+     10,
+     15
+    ],
+    "count": 2
+   },
+   {
+    "item": "Practice One",
+    "kind": "practice",
+    "region": "lower",
+    "last": null,
+    "lift": "Lift One",
+    "session": "X",
+    "from_kg": 80.0,
+    "from": "easy",
+    "variant": 0,
+    "kg": 55.0,
+    "warmup": [
+     [
+      15.0,
+      6
+     ],
+     [
+      30.0,
+      4
+     ],
+     [
+      42.5,
+      2
+     ]
+    ]
+   },
+   {
+    "item": "Practice One",
+    "kind": "practice",
+    "region": "lower",
+    "last": null,
+    "lift": "Lift One",
+    "session": "X",
+    "from_kg": 80.0,
+    "from": "easy",
+    "variant": 1,
+    "kg": 30.0,
+    "warmup": [
+     [
+      15.0,
+      6
+     ],
+     [
+      22.5,
+      2
+     ]
+    ]
+   },
+   {
+    "item": "Practice One",
+    "kind": "practice",
+    "region": "lower",
+    "last": null,
+    "lift": "Lift One",
+    "session": "X",
+    "from_kg": 80.0,
+    "from": "easy",
+    "variant": 2,
+    "kg": 20.0,
+    "warmup": [
+     [
+      15.0,
+      6
+     ]
+    ]
+   },
+   {
+    "item": "Practice One",
+    "kind": "practice",
+    "region": "lower",
+    "last": null,
+    "lift": "Lift One",
+    "session": "X",
+    "from_kg": 80.0,
+    "from": "easy",
+    "variant": 3,
+    "kg": 15.0,
+    "warmup": []
+   },
+   {
+    "item": "Practice Four",
+    "kind": "practice",
+    "region": "upper",
+    "last": null,
+    "lift": "Lift Four",
+    "session": "Y",
+    "from_kg": 60.0,
+    "from": "easy",
+    "variant": 0,
+    "kg": 40.0,
+    "warmup": [
+     [
+      15.0,
+      6
+     ],
+     [
+      20.0,
+      4
+     ],
+     [
+      30.0,
+      2
+     ]
+    ]
+   },
+   {
+    "item": "Practice Four",
+    "kind": "practice",
+    "region": "upper",
+    "last": null,
+    "lift": "Lift Four",
+    "session": "Y",
+    "from_kg": 60.0,
+    "from": "easy",
+    "variant": 1,
+    "kg": 30.0,
+    "warmup": [
+     [
+      15.0,
+      6
+     ],
+     [
+      22.5,
+      2
+     ]
+    ]
+   },
+   {
+    "item": "Practice Four",
+    "kind": "practice",
+    "region": "upper",
+    "last": null,
+    "lift": "Lift Four",
+    "session": "Y",
+    "from_kg": 60.0,
+    "from": "easy",
+    "variant": 2,
+    "kg": 20.0,
+    "warmup": [
+     [
+      15.0,
+      6
+     ]
+    ]
+   },
+   {
+    "item": "Practice Four",
+    "kind": "practice",
+    "region": "upper",
+    "last": null,
+    "lift": "Lift Four",
+    "session": "Y",
+    "from_kg": 60.0,
+    "from": "easy",
+    "variant": 3,
+    "kg": 15.0,
+    "warmup": []
+   },
+   {
+    "item": "Mobility Up",
+    "kind": "mobility",
+    "region": "upper",
+    "last": null,
+    "minutes": 4
+   },
+   {
+    "item": "Mobility Hips",
+    "kind": "mobility",
+    "region": "other",
+    "last": null,
+    "minutes": 5
+   }
+  ],
+  "texts": {
+   "card_title": "Made-up in-session rules",
+   "card_rules": [
+    "Rate every set with a letter right after it (made up).",
+    "Follow-ups stop at the stop letter or the cap, whichever comes first (made up)."
+   ],
+   "rungs": [
+    "as planned",
+    "nothing at the hard letter: an RM aimed at it aims at the middle letter, and follow-ups stop before it",
+    "as rung 1, and follow-ups stop at their goal; tier-3 lifts do one set fewer; nothing moves forward or back",
+    "as rung 2, and no RM: follow-ups only, at the planned weight and the easy letter, half their goal (at least 1)",
+    "the floor: one follow-up set per lift, at the easy letter"
+   ],
+   "leg_question": "A long or hard run yesterday, or one on Garmin's plan for tomorrow?",
+   "leg_yes": "your answer: a long or hard run yesterday or tomorrow: lower-body lifts at the floor",
+   "heavy": "the last warm-up set felt heavy: 1 more step for this lift",
+   "warm_up_question": "Warm-up done. The last set felt:",
+   "not_seen": "Logged on this phone since the PC's last update: the PC has not planned from it yet, so this session repeats that one's prescription, held.",
+   "no_day_dose": "No card from the PC for this day: the dose is Garmin's phase and your check-in only. The PC's running workload, watch trends and check-in stretch could not be seen.",
+   "no_phase_day": "The PC's last update does not reach this day: the dose uses the last day it sent, and Garmin's phase could have changed since.",
+   "no_check_in": "No check-in for this day: the app cannot see illness, injury or your answers.",
+   "no_plan_day": "No strength training today: the PC has not sent a plan for this day.",
+   "floor_sessions": "{count} strength sessions in the {days} days before: this one at the floor (cap, judgement)",
+   "floor_rest_one": "no rest day since the last session: the floor (cap, judgement)",
+   "floor_rest": "fewer than {days} rest days since the last session: the floor (cap, judgement)",
+   "judgement": "The rungs, caps and pace are the app's judgement, not yet tested on you.",
+   "footer": "Not medical advice: for pain, an injury or an illness, a clinician's advice comes first."
+  }
+ }
+}

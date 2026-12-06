@@ -1,0 +1,4676 @@
+{
+ "good": {
+  "session": "X",
+  "mode": "live",
+  "rung": 4,
+  "steps": 4,
+  "leg": "no",
+  "parts": [],
+  "plan": null,
+  "lifts": [
+   {
+    "lift": "Lift One",
+    "tier": 1,
+    "rung": 0,
+    "target": "middle",
+    "kg": 80.0,
+    "reps": 4,
+    "range": null,
+    "goal": 4,
+    "cap": 4,
+    "warm_up": "usual",
+    "ended": "done",
+    "sets": [
+     {
+      "kind": "rm",
+      "kg": 80.0,
+      "reps": 4,
+      "letter": "middle",
+      "form": true
+     },
+     {
+      "kind": "follow",
+      "kg": 80.0,
+      "reps": 2,
+      "letter": "easy"
+     },
+     {
+      "kind": "follow",
+      "kg": 80.0,
+      "reps": 2,
+      "letter": "easy"
+     },
+     {
+      "kind": "follow",
+      "kg": 80.0,
+      "reps": 2,
+      "letter": "easy"
+     },
+     {
+      "kind": "follow",
+      "kg": 80.0,
+      "reps": 2,
+      "letter": "easy"
+     },
+     {
+      "kind": "follow",
+      "kg": 80.0,
+      "reps": 2,
+      "letter": "easy"
+     },
+     {
+      "kind": "extra",
+      "kg": 80.0,
+      "reps": 2,
+      "letter": "middle"
+     }
+    ]
+   },
+   {
+    "lift": "Lift Three",
+    "tier": 3,
+    "rung": 0,
+    "target": "middle",
+    "kg": 20.0,
+    "reps": null,
+    "range": [
+     9,
+     13
+    ],
+    "goal": 2,
+    "cap": 2,
+    "warm_up": "none",
+    "ended": "done",
+    "sets": [
+     {
+      "kind": "range",
+      "kg": 20.0,
+      "reps": 13,
+      "letter": "middle"
+     },
+     {
+      "kind": "range",
+      "kg": 20.0,
+      "reps": 11,
+      "letter": "middle"
+     }
+    ]
+   },
+   {
+    "lift": "Lift Two",
+    "tier": 2,
+    "rung": 4,
+    "target": "middle",
+    "kg": 80.0,
+    "reps": 4,
+    "range": null,
+    "goal": 4,
+    "cap": 5,
+    "warm_up": "usual",
+    "ended": "pain",
+    "sets": [
+     {
+      "kind": "follow",
+      "kg": 80.0,
+      "reps": 2,
+      "letter": "easy"
+     }
+    ]
+   }
+  ],
+  "format": 1,
+  "started_at": "2026-12-01T17:00:00Z"
+ },
+ "bad": {
+  "unknown field": {
+   "session": "X",
+   "mode": "live",
+   "rung": 4,
+   "steps": 4,
+   "leg": "no",
+   "parts": [],
+   "plan": null,
+   "lifts": [
+    {
+     "lift": "Lift One",
+     "tier": 1,
+     "rung": 0,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 4,
+     "warm_up": "usual",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Three",
+     "tier": 3,
+     "rung": 0,
+     "target": "middle",
+     "kg": 20.0,
+     "reps": null,
+     "range": [
+      9,
+      13
+     ],
+     "goal": 2,
+     "cap": 2,
+     "warm_up": "none",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 13,
+       "letter": "middle"
+      },
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 11,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Two",
+     "tier": 2,
+     "rung": 4,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 5,
+     "warm_up": "usual",
+     "ended": "pain",
+     "sets": [
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    }
+   ],
+   "format": 1,
+   "started_at": "2026-12-01T17:00:00Z",
+   "colour": "red"
+  },
+  "format": {
+   "session": "X",
+   "mode": "live",
+   "rung": 4,
+   "steps": 4,
+   "leg": "no",
+   "parts": [],
+   "plan": null,
+   "lifts": [
+    {
+     "lift": "Lift One",
+     "tier": 1,
+     "rung": 0,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 4,
+     "warm_up": "usual",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Three",
+     "tier": 3,
+     "rung": 0,
+     "target": "middle",
+     "kg": 20.0,
+     "reps": null,
+     "range": [
+      9,
+      13
+     ],
+     "goal": 2,
+     "cap": 2,
+     "warm_up": "none",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 13,
+       "letter": "middle"
+      },
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 11,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Two",
+     "tier": 2,
+     "rung": 4,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 5,
+     "warm_up": "usual",
+     "ended": "pain",
+     "sets": [
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    }
+   ],
+   "format": 2,
+   "started_at": "2026-12-01T17:00:00Z"
+  },
+  "mode": {
+   "session": "X",
+   "mode": "practice",
+   "rung": 4,
+   "steps": 4,
+   "leg": "no",
+   "parts": [],
+   "plan": null,
+   "lifts": [
+    {
+     "lift": "Lift One",
+     "tier": 1,
+     "rung": 0,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 4,
+     "warm_up": "usual",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Three",
+     "tier": 3,
+     "rung": 0,
+     "target": "middle",
+     "kg": 20.0,
+     "reps": null,
+     "range": [
+      9,
+      13
+     ],
+     "goal": 2,
+     "cap": 2,
+     "warm_up": "none",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 13,
+       "letter": "middle"
+      },
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 11,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Two",
+     "tier": 2,
+     "rung": 4,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 5,
+     "warm_up": "usual",
+     "ended": "pain",
+     "sets": [
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    }
+   ],
+   "format": 1,
+   "started_at": "2026-12-01T17:00:00Z"
+  },
+  "rung": {
+   "session": "X",
+   "mode": "live",
+   "rung": 5,
+   "steps": 4,
+   "leg": "no",
+   "parts": [],
+   "plan": null,
+   "lifts": [
+    {
+     "lift": "Lift One",
+     "tier": 1,
+     "rung": 0,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 4,
+     "warm_up": "usual",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Three",
+     "tier": 3,
+     "rung": 0,
+     "target": "middle",
+     "kg": 20.0,
+     "reps": null,
+     "range": [
+      9,
+      13
+     ],
+     "goal": 2,
+     "cap": 2,
+     "warm_up": "none",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 13,
+       "letter": "middle"
+      },
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 11,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Two",
+     "tier": 2,
+     "rung": 4,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 5,
+     "warm_up": "usual",
+     "ended": "pain",
+     "sets": [
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    }
+   ],
+   "format": 1,
+   "started_at": "2026-12-01T17:00:00Z"
+  },
+  "leg": {
+   "session": "X",
+   "mode": "live",
+   "rung": 4,
+   "steps": 4,
+   "leg": "maybe",
+   "parts": [],
+   "plan": null,
+   "lifts": [
+    {
+     "lift": "Lift One",
+     "tier": 1,
+     "rung": 0,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 4,
+     "warm_up": "usual",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Three",
+     "tier": 3,
+     "rung": 0,
+     "target": "middle",
+     "kg": 20.0,
+     "reps": null,
+     "range": [
+      9,
+      13
+     ],
+     "goal": 2,
+     "cap": 2,
+     "warm_up": "none",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 13,
+       "letter": "middle"
+      },
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 11,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Two",
+     "tier": 2,
+     "rung": 4,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 5,
+     "warm_up": "usual",
+     "ended": "pain",
+     "sets": [
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    }
+   ],
+   "format": 1,
+   "started_at": "2026-12-01T17:00:00Z"
+  },
+  "parts": {
+   "session": "X",
+   "mode": "live",
+   "rung": 4,
+   "steps": 4,
+   "leg": "no",
+   "parts": [
+    "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   ],
+   "plan": null,
+   "lifts": [
+    {
+     "lift": "Lift One",
+     "tier": 1,
+     "rung": 0,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 4,
+     "warm_up": "usual",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Three",
+     "tier": 3,
+     "rung": 0,
+     "target": "middle",
+     "kg": 20.0,
+     "reps": null,
+     "range": [
+      9,
+      13
+     ],
+     "goal": 2,
+     "cap": 2,
+     "warm_up": "none",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 13,
+       "letter": "middle"
+      },
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 11,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Two",
+     "tier": 2,
+     "rung": 4,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 5,
+     "warm_up": "usual",
+     "ended": "pain",
+     "sets": [
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    }
+   ],
+   "format": 1,
+   "started_at": "2026-12-01T17:00:00Z"
+  },
+  "no lifts": {
+   "session": "X",
+   "mode": "live",
+   "rung": 4,
+   "steps": 4,
+   "leg": "no",
+   "parts": [],
+   "plan": null,
+   "lifts": [],
+   "format": 1,
+   "started_at": "2026-12-01T17:00:00Z"
+  },
+  "lift name": {
+   "session": "X",
+   "mode": "live",
+   "rung": 4,
+   "steps": 4,
+   "leg": "no",
+   "parts": [],
+   "plan": null,
+   "lifts": [
+    {
+     "lift": "",
+     "tier": 1,
+     "rung": 0,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 4,
+     "warm_up": "usual",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Three",
+     "tier": 3,
+     "rung": 0,
+     "target": "middle",
+     "kg": 20.0,
+     "reps": null,
+     "range": [
+      9,
+      13
+     ],
+     "goal": 2,
+     "cap": 2,
+     "warm_up": "none",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 13,
+       "letter": "middle"
+      },
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 11,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Two",
+     "tier": 2,
+     "rung": 4,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 5,
+     "warm_up": "usual",
+     "ended": "pain",
+     "sets": [
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    }
+   ],
+   "format": 1,
+   "started_at": "2026-12-01T17:00:00Z"
+  },
+  "tier": {
+   "session": "X",
+   "mode": "live",
+   "rung": 4,
+   "steps": 4,
+   "leg": "no",
+   "parts": [],
+   "plan": null,
+   "lifts": [
+    {
+     "lift": "Lift One",
+     "tier": 4,
+     "rung": 0,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 4,
+     "warm_up": "usual",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Three",
+     "tier": 3,
+     "rung": 0,
+     "target": "middle",
+     "kg": 20.0,
+     "reps": null,
+     "range": [
+      9,
+      13
+     ],
+     "goal": 2,
+     "cap": 2,
+     "warm_up": "none",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 13,
+       "letter": "middle"
+      },
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 11,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Two",
+     "tier": 2,
+     "rung": 4,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 5,
+     "warm_up": "usual",
+     "ended": "pain",
+     "sets": [
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    }
+   ],
+   "format": 1,
+   "started_at": "2026-12-01T17:00:00Z"
+  },
+  "ended": {
+   "session": "X",
+   "mode": "live",
+   "rung": 4,
+   "steps": 4,
+   "leg": "no",
+   "parts": [],
+   "plan": null,
+   "lifts": [
+    {
+     "lift": "Lift One",
+     "tier": 1,
+     "rung": 0,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 4,
+     "warm_up": "usual",
+     "ended": "tired",
+     "sets": [
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Three",
+     "tier": 3,
+     "rung": 0,
+     "target": "middle",
+     "kg": 20.0,
+     "reps": null,
+     "range": [
+      9,
+      13
+     ],
+     "goal": 2,
+     "cap": 2,
+     "warm_up": "none",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 13,
+       "letter": "middle"
+      },
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 11,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Two",
+     "tier": 2,
+     "rung": 4,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 5,
+     "warm_up": "usual",
+     "ended": "pain",
+     "sets": [
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    }
+   ],
+   "format": 1,
+   "started_at": "2026-12-01T17:00:00Z"
+  },
+  "warm-up": {
+   "session": "X",
+   "mode": "live",
+   "rung": 4,
+   "steps": 4,
+   "leg": "no",
+   "parts": [],
+   "plan": null,
+   "lifts": [
+    {
+     "lift": "Lift One",
+     "tier": 1,
+     "rung": 0,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 4,
+     "warm_up": "cold",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Three",
+     "tier": 3,
+     "rung": 0,
+     "target": "middle",
+     "kg": 20.0,
+     "reps": null,
+     "range": [
+      9,
+      13
+     ],
+     "goal": 2,
+     "cap": 2,
+     "warm_up": "none",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 13,
+       "letter": "middle"
+      },
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 11,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Two",
+     "tier": 2,
+     "rung": 4,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 5,
+     "warm_up": "usual",
+     "ended": "pain",
+     "sets": [
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    }
+   ],
+   "format": 1,
+   "started_at": "2026-12-01T17:00:00Z"
+  },
+  "range": {
+   "session": "X",
+   "mode": "live",
+   "rung": 4,
+   "steps": 4,
+   "leg": "no",
+   "parts": [],
+   "plan": null,
+   "lifts": [
+    {
+     "lift": "Lift One",
+     "tier": 1,
+     "rung": 0,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 4,
+     "warm_up": "usual",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Three",
+     "tier": 3,
+     "rung": 0,
+     "target": "middle",
+     "kg": 20.0,
+     "reps": null,
+     "range": [
+      12,
+      9
+     ],
+     "goal": 2,
+     "cap": 2,
+     "warm_up": "none",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 13,
+       "letter": "middle"
+      },
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 11,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Two",
+     "tier": 2,
+     "rung": 4,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 5,
+     "warm_up": "usual",
+     "ended": "pain",
+     "sets": [
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    }
+   ],
+   "format": 1,
+   "started_at": "2026-12-01T17:00:00Z"
+  },
+  "set kind": {
+   "session": "X",
+   "mode": "live",
+   "rung": 4,
+   "steps": 4,
+   "leg": "no",
+   "parts": [],
+   "plan": null,
+   "lifts": [
+    {
+     "lift": "Lift One",
+     "tier": 1,
+     "rung": 0,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 4,
+     "warm_up": "usual",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "warm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Three",
+     "tier": 3,
+     "rung": 0,
+     "target": "middle",
+     "kg": 20.0,
+     "reps": null,
+     "range": [
+      9,
+      13
+     ],
+     "goal": 2,
+     "cap": 2,
+     "warm_up": "none",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 13,
+       "letter": "middle"
+      },
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 11,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Two",
+     "tier": 2,
+     "rung": 4,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 5,
+     "warm_up": "usual",
+     "ended": "pain",
+     "sets": [
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    }
+   ],
+   "format": 1,
+   "started_at": "2026-12-01T17:00:00Z"
+  },
+  "letter": {
+   "session": "X",
+   "mode": "live",
+   "rung": 4,
+   "steps": 4,
+   "leg": "no",
+   "parts": [],
+   "plan": null,
+   "lifts": [
+    {
+     "lift": "Lift One",
+     "tier": 1,
+     "rung": 0,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 4,
+     "warm_up": "usual",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "E",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Three",
+     "tier": 3,
+     "rung": 0,
+     "target": "middle",
+     "kg": 20.0,
+     "reps": null,
+     "range": [
+      9,
+      13
+     ],
+     "goal": 2,
+     "cap": 2,
+     "warm_up": "none",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 13,
+       "letter": "middle"
+      },
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 11,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Two",
+     "tier": 2,
+     "rung": 4,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 5,
+     "warm_up": "usual",
+     "ended": "pain",
+     "sets": [
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    }
+   ],
+   "format": 1,
+   "started_at": "2026-12-01T17:00:00Z"
+  },
+  "reps": {
+   "session": "X",
+   "mode": "live",
+   "rung": 4,
+   "steps": 4,
+   "leg": "no",
+   "parts": [],
+   "plan": null,
+   "lifts": [
+    {
+     "lift": "Lift One",
+     "tier": 1,
+     "rung": 0,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 4,
+     "warm_up": "usual",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 101,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Three",
+     "tier": 3,
+     "rung": 0,
+     "target": "middle",
+     "kg": 20.0,
+     "reps": null,
+     "range": [
+      9,
+      13
+     ],
+     "goal": 2,
+     "cap": 2,
+     "warm_up": "none",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 13,
+       "letter": "middle"
+      },
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 11,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Two",
+     "tier": 2,
+     "rung": 4,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 5,
+     "warm_up": "usual",
+     "ended": "pain",
+     "sets": [
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    }
+   ],
+   "format": 1,
+   "started_at": "2026-12-01T17:00:00Z"
+  },
+  "kg": {
+   "session": "X",
+   "mode": "live",
+   "rung": 4,
+   "steps": 4,
+   "leg": "no",
+   "parts": [],
+   "plan": null,
+   "lifts": [
+    {
+     "lift": "Lift One",
+     "tier": 1,
+     "rung": 0,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 4,
+     "warm_up": "usual",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "rm",
+       "kg": -1,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Three",
+     "tier": 3,
+     "rung": 0,
+     "target": "middle",
+     "kg": 20.0,
+     "reps": null,
+     "range": [
+      9,
+      13
+     ],
+     "goal": 2,
+     "cap": 2,
+     "warm_up": "none",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 13,
+       "letter": "middle"
+      },
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 11,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Two",
+     "tier": 2,
+     "rung": 4,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 5,
+     "warm_up": "usual",
+     "ended": "pain",
+     "sets": [
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    }
+   ],
+   "format": 1,
+   "started_at": "2026-12-01T17:00:00Z"
+  },
+  "tap sent as false": {
+   "session": "X",
+   "mode": "live",
+   "rung": 4,
+   "steps": 4,
+   "leg": "no",
+   "parts": [],
+   "plan": null,
+   "lifts": [
+    {
+     "lift": "Lift One",
+     "tier": 1,
+     "rung": 0,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 4,
+     "warm_up": "usual",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true,
+       "left4": false
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Three",
+     "tier": 3,
+     "rung": 0,
+     "target": "middle",
+     "kg": 20.0,
+     "reps": null,
+     "range": [
+      9,
+      13
+     ],
+     "goal": 2,
+     "cap": 2,
+     "warm_up": "none",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 13,
+       "letter": "middle"
+      },
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 11,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Two",
+     "tier": 2,
+     "rung": 4,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 5,
+     "warm_up": "usual",
+     "ended": "pain",
+     "sets": [
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    }
+   ],
+   "format": 1,
+   "started_at": "2026-12-01T17:00:00Z"
+  },
+  "rest": {
+   "session": "X",
+   "mode": "live",
+   "rung": 4,
+   "steps": 4,
+   "leg": "no",
+   "parts": [],
+   "plan": null,
+   "lifts": [
+    {
+     "lift": "Lift One",
+     "tier": 1,
+     "rung": 0,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 4,
+     "warm_up": "usual",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true,
+       "rest_s": 99999
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Three",
+     "tier": 3,
+     "rung": 0,
+     "target": "middle",
+     "kg": 20.0,
+     "reps": null,
+     "range": [
+      9,
+      13
+     ],
+     "goal": 2,
+     "cap": 2,
+     "warm_up": "none",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 13,
+       "letter": "middle"
+      },
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 11,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Two",
+     "tier": 2,
+     "rung": 4,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 5,
+     "warm_up": "usual",
+     "ended": "pain",
+     "sets": [
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    }
+   ],
+   "format": 1,
+   "started_at": "2026-12-01T17:00:00Z"
+  },
+  "set field": {
+   "session": "X",
+   "mode": "live",
+   "rung": 4,
+   "steps": 4,
+   "leg": "no",
+   "parts": [],
+   "plan": null,
+   "lifts": [
+    {
+     "lift": "Lift One",
+     "tier": 1,
+     "rung": 0,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 4,
+     "warm_up": "usual",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true,
+       "note": "x"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Three",
+     "tier": 3,
+     "rung": 0,
+     "target": "middle",
+     "kg": 20.0,
+     "reps": null,
+     "range": [
+      9,
+      13
+     ],
+     "goal": 2,
+     "cap": 2,
+     "warm_up": "none",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 13,
+       "letter": "middle"
+      },
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 11,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Two",
+     "tier": 2,
+     "rung": 4,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 5,
+     "warm_up": "usual",
+     "ended": "pain",
+     "sets": [
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    }
+   ],
+   "format": 1,
+   "started_at": "2026-12-01T17:00:00Z"
+  },
+  "too many sets": {
+   "session": "X",
+   "mode": "live",
+   "rung": 4,
+   "steps": 4,
+   "leg": "no",
+   "parts": [],
+   "plan": null,
+   "lifts": [
+    {
+     "lift": "Lift One",
+     "tier": 1,
+     "rung": 0,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 4,
+     "warm_up": "usual",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      },
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      },
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      },
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      },
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      },
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      },
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      },
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      },
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      },
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Three",
+     "tier": 3,
+     "rung": 0,
+     "target": "middle",
+     "kg": 20.0,
+     "reps": null,
+     "range": [
+      9,
+      13
+     ],
+     "goal": 2,
+     "cap": 2,
+     "warm_up": "none",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 13,
+       "letter": "middle"
+      },
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 11,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Two",
+     "tier": 2,
+     "rung": 4,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 5,
+     "warm_up": "usual",
+     "ended": "pain",
+     "sets": [
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    }
+   ],
+   "format": 1,
+   "started_at": "2026-12-01T17:00:00Z"
+  },
+  "at": {
+   "session": "X",
+   "mode": "live",
+   "rung": 4,
+   "steps": 4,
+   "leg": "no",
+   "parts": [],
+   "plan": null,
+   "lifts": [
+    {
+     "lift": "Lift One",
+     "tier": 1,
+     "rung": 0,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 4,
+     "warm_up": "usual",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "rm",
+       "kg": 80.0,
+       "reps": 4,
+       "letter": "middle",
+       "form": true,
+       "at": "yesterday"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kind": "extra",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Three",
+     "tier": 3,
+     "rung": 0,
+     "target": "middle",
+     "kg": 20.0,
+     "reps": null,
+     "range": [
+      9,
+      13
+     ],
+     "goal": 2,
+     "cap": 2,
+     "warm_up": "none",
+     "ended": "done",
+     "sets": [
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 13,
+       "letter": "middle"
+      },
+      {
+       "kind": "range",
+       "kg": 20.0,
+       "reps": 11,
+       "letter": "middle"
+      }
+     ]
+    },
+    {
+     "lift": "Lift Two",
+     "tier": 2,
+     "rung": 4,
+     "target": "middle",
+     "kg": 80.0,
+     "reps": 4,
+     "range": null,
+     "goal": 4,
+     "cap": 5,
+     "warm_up": "usual",
+     "ended": "pain",
+     "sets": [
+      {
+       "kind": "follow",
+       "kg": 80.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    }
+   ],
+   "format": 1,
+   "started_at": "2026-12-01T17:00:00Z"
+  }
+ },
+ "micro_good": {
+  "format": 1,
+  "type": "micro",
+  "plan": "made-up",
+  "mode": "live",
+  "rung": 0,
+  "steps": 0,
+  "parts": [],
+  "leg": "no",
+  "started_at": "2026-12-01T11:40:00Z",
+  "items": [
+   {
+    "item": "Item Up",
+    "kind": "add",
+    "region": "upper",
+    "kg": 6.0,
+    "reps": 12,
+    "goal": 2,
+    "range": [
+     12,
+     20
+    ],
+    "ended": "done",
+    "sets": [
+     {
+      "kg": 6.0,
+      "reps": 12,
+      "letter": "easy"
+     },
+     {
+      "kg": 6.0,
+      "reps": 11,
+      "letter": "easy"
+     }
+    ]
+   },
+   {
+    "item": "Practice One",
+    "kind": "practice",
+    "region": "lower",
+    "lift": "Lift One",
+    "kg": 55.0,
+    "reps": 2,
+    "goal": 3,
+    "warm_ups": 1,
+    "speed": "fast",
+    "ended": "done",
+    "sets": [
+     {
+      "kg": 55.0,
+      "reps": 2,
+      "letter": "easy"
+     },
+     {
+      "kg": 55.0,
+      "reps": 2,
+      "letter": "easy"
+     },
+     {
+      "kg": 55.0,
+      "reps": 2,
+      "letter": "easy"
+     }
+    ]
+   },
+   {
+    "item": "Mobility Up",
+    "kind": "mobility",
+    "region": "upper",
+    "minutes": 4,
+    "ended": "done",
+    "sets": []
+   }
+  ]
+ },
+ "micro_bad": {
+  "micro: another type": {
+   "format": 1,
+   "type": "mini",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 0,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "2026-12-01T11:40:00Z",
+   "items": [
+    {
+     "item": "Item Up",
+     "kind": "add",
+     "region": "upper",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      12,
+      20
+     ],
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "fast",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 4,
+     "ended": "done",
+     "sets": []
+    }
+   ]
+  },
+  "micro: unknown field": {
+   "format": 1,
+   "type": "micro",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 0,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "2026-12-01T11:40:00Z",
+   "items": [
+    {
+     "item": "Item Up",
+     "kind": "add",
+     "region": "upper",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      12,
+      20
+     ],
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "fast",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 4,
+     "ended": "done",
+     "sets": []
+    }
+   ],
+   "colour": "red"
+  },
+  "micro: a main session's key": {
+   "format": 1,
+   "type": "micro",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 0,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "2026-12-01T11:40:00Z",
+   "items": [
+    {
+     "item": "Item Up",
+     "kind": "add",
+     "region": "upper",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      12,
+      20
+     ],
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "fast",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 4,
+     "ended": "done",
+     "sets": []
+    }
+   ],
+   "session": "X"
+  },
+  "micro: lifts instead of items": {
+   "format": 1,
+   "type": "micro",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 0,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "2026-12-01T11:40:00Z",
+   "lifts": [
+    {
+     "item": "Item Up",
+     "kind": "add",
+     "region": "upper",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      12,
+      20
+     ],
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "fast",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 4,
+     "ended": "done",
+     "sets": []
+    }
+   ]
+  },
+  "micro: no items": {
+   "format": 1,
+   "type": "micro",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 0,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "2026-12-01T11:40:00Z",
+   "items": []
+  },
+  "micro: too many items": {
+   "format": 1,
+   "type": "micro",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 0,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "2026-12-01T11:40:00Z",
+   "items": [
+    {
+     "item": "Item Up",
+     "kind": "add",
+     "region": "upper",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      12,
+      20
+     ],
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "fast",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 4,
+     "ended": "done",
+     "sets": []
+    },
+    {
+     "item": "Item Up",
+     "kind": "add",
+     "region": "upper",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      12,
+      20
+     ],
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "fast",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 4,
+     "ended": "done",
+     "sets": []
+    }
+   ]
+  },
+  "micro: format": {
+   "format": 2,
+   "type": "micro",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 0,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "2026-12-01T11:40:00Z",
+   "items": [
+    {
+     "item": "Item Up",
+     "kind": "add",
+     "region": "upper",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      12,
+      20
+     ],
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "fast",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 4,
+     "ended": "done",
+     "sets": []
+    }
+   ]
+  },
+  "micro: rung": {
+   "format": 1,
+   "type": "micro",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 5,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "2026-12-01T11:40:00Z",
+   "items": [
+    {
+     "item": "Item Up",
+     "kind": "add",
+     "region": "upper",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      12,
+      20
+     ],
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "fast",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 4,
+     "ended": "done",
+     "sets": []
+    }
+   ]
+  },
+  "micro: started_at": {
+   "format": 1,
+   "type": "micro",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 0,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "yesterday",
+   "items": [
+    {
+     "item": "Item Up",
+     "kind": "add",
+     "region": "upper",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      12,
+      20
+     ],
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "fast",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 4,
+     "ended": "done",
+     "sets": []
+    }
+   ]
+  },
+  "micro: item kind": {
+   "format": 1,
+   "type": "micro",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 0,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "2026-12-01T11:40:00Z",
+   "items": [
+    {
+     "item": "Item Up",
+     "kind": "cardio",
+     "region": "upper",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      12,
+      20
+     ],
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "fast",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 4,
+     "ended": "done",
+     "sets": []
+    }
+   ]
+  },
+  "micro: region": {
+   "format": 1,
+   "type": "micro",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 0,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "2026-12-01T11:40:00Z",
+   "items": [
+    {
+     "item": "Item Up",
+     "kind": "add",
+     "region": "core",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      12,
+      20
+     ],
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "fast",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 4,
+     "ended": "done",
+     "sets": []
+    }
+   ]
+  },
+  "micro: ended": {
+   "format": 1,
+   "type": "micro",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 0,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "2026-12-01T11:40:00Z",
+   "items": [
+    {
+     "item": "Item Up",
+     "kind": "add",
+     "region": "upper",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      12,
+      20
+     ],
+     "ended": "tired",
+     "sets": [
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "fast",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 4,
+     "ended": "done",
+     "sets": []
+    }
+   ]
+  },
+  "micro: range": {
+   "format": 1,
+   "type": "micro",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 0,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "2026-12-01T11:40:00Z",
+   "items": [
+    {
+     "item": "Item Up",
+     "kind": "add",
+     "region": "upper",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      20,
+      12
+     ],
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "fast",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 4,
+     "ended": "done",
+     "sets": []
+    }
+   ]
+  },
+  "micro: speed": {
+   "format": 1,
+   "type": "micro",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 0,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "2026-12-01T11:40:00Z",
+   "items": [
+    {
+     "item": "Item Up",
+     "kind": "add",
+     "region": "upper",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      12,
+      20
+     ],
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "quick",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 4,
+     "ended": "done",
+     "sets": []
+    }
+   ]
+  },
+  "micro: minutes": {
+   "format": 1,
+   "type": "micro",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 0,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "2026-12-01T11:40:00Z",
+   "items": [
+    {
+     "item": "Item Up",
+     "kind": "add",
+     "region": "upper",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      12,
+      20
+     ],
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "fast",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 11,
+     "ended": "done",
+     "sets": []
+    }
+   ]
+  },
+  "micro: an RM": {
+   "format": 1,
+   "type": "micro",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 0,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "2026-12-01T11:40:00Z",
+   "items": [
+    {
+     "item": "Item Up",
+     "kind": "add",
+     "region": "upper",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      12,
+      20
+     ],
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy",
+       "kind": "rm"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "fast",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 4,
+     "ended": "done",
+     "sets": []
+    }
+   ]
+  },
+  "micro: letter": {
+   "format": 1,
+   "type": "micro",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 0,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "2026-12-01T11:40:00Z",
+   "items": [
+    {
+     "item": "Item Up",
+     "kind": "add",
+     "region": "upper",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      12,
+      20
+     ],
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "E"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "fast",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 4,
+     "ended": "done",
+     "sets": []
+    }
+   ]
+  },
+  "micro: reps": {
+   "format": 1,
+   "type": "micro",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 0,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "2026-12-01T11:40:00Z",
+   "items": [
+    {
+     "item": "Item Up",
+     "kind": "add",
+     "region": "upper",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      12,
+      20
+     ],
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 6.0,
+       "reps": 101,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "fast",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 4,
+     "ended": "done",
+     "sets": []
+    }
+   ]
+  },
+  "micro: kg": {
+   "format": 1,
+   "type": "micro",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 0,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "2026-12-01T11:40:00Z",
+   "items": [
+    {
+     "item": "Item Up",
+     "kind": "add",
+     "region": "upper",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      12,
+      20
+     ],
+     "ended": "done",
+     "sets": [
+      {
+       "kg": -1,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "fast",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 4,
+     "ended": "done",
+     "sets": []
+    }
+   ]
+  },
+  "micro: too many sets": {
+   "format": 1,
+   "type": "micro",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 0,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "2026-12-01T11:40:00Z",
+   "items": [
+    {
+     "item": "Item Up",
+     "kind": "add",
+     "region": "upper",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      12,
+      20
+     ],
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "fast",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 4,
+     "ended": "done",
+     "sets": []
+    }
+   ]
+  },
+  "micro: item name": {
+   "format": 1,
+   "type": "micro",
+   "plan": "made-up",
+   "mode": "live",
+   "rung": 0,
+   "steps": 0,
+   "parts": [],
+   "leg": "no",
+   "started_at": "2026-12-01T11:40:00Z",
+   "items": [
+    {
+     "item": "",
+     "kind": "add",
+     "region": "upper",
+     "kg": 6.0,
+     "reps": 12,
+     "goal": 2,
+     "range": [
+      12,
+      20
+     ],
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 6.0,
+       "reps": 12,
+       "letter": "easy"
+      },
+      {
+       "kg": 6.0,
+       "reps": 11,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Practice One",
+     "kind": "practice",
+     "region": "lower",
+     "lift": "Lift One",
+     "kg": 55.0,
+     "reps": 2,
+     "goal": 3,
+     "warm_ups": 1,
+     "speed": "fast",
+     "ended": "done",
+     "sets": [
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      },
+      {
+       "kg": 55.0,
+       "reps": 2,
+       "letter": "easy"
+      }
+     ]
+    },
+    {
+     "item": "Mobility Up",
+     "kind": "mobility",
+     "region": "upper",
+     "minutes": 4,
+     "ended": "done",
+     "sets": []
+    }
+   ]
+  }
+ }
+}
