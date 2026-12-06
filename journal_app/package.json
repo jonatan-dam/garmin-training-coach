@@ -1,0 +1,18 @@
+{
+  "name": "coach-journal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "jose": "6.2.13"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "1.4.10",
+    "vitest": "5.0.5",
+    "wrangler": "4.155.0"
+  }
+}

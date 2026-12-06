@@ -1,0 +1,43 @@
+# Phone journal Worker. Setup steps: docs/journal_app_setup.md.
+# Nothing here is secret. ALLOWED_EMAILS and SERVICE_TOKEN_USERS hold personal identifiers, so
+# they are set with `npx wrangler secret put` and never committed.
+name = "coach-journal"
+main = "src/worker.js"
+compatibility_date = "2026-09-01"
+workers_dev = true
+preview_urls = false
+send_metrics = false  # no wrangler usage telemetry
+logpush = false  # no trace events to Workers Logpush
+
+# No logs, traces or issue reports: invocation logs hold request and response details (D55).
+# Names from wrangler's own config schema (node_modules/wrangler/config-schema.json); a test
+# (tests/test_phone_page.py) keeps every one of them off.
+[observability]
+enabled = false
+
+[observability.logs]
+enabled = false
+invocation_logs = false
+persist = false
+
+[observability.traces]
+enabled = false
+persist = false
+
+[observability.issues]
+enabled = false
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true  # every request, including the page itself, is authenticated first
+
+[vars]
+ACCESS_TEAM_DOMAIN = "https://smartcoach.cloudflareaccess.com"  # https://<team-name>.cloudflareaccess.com (set during setup)
+ACCESS_AUD = "799260561daa25dfe3a700c5a30a7057dd008e56a9b537b2c1ef2ac84c42916e"          # the Access application's "Application Audience (AUD) Tag"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "coach-journal"
+database_id = "1ac34e8c-b77f-4904-886a-bdaf1cb6670f"
+migrations_dir = "migrations"
