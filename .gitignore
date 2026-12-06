@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Personal data and secrets must never enter the repo (see CLAUDE.md, roadmap D1/D11).
+# Data lives in the OneDrive TrainingData folder; these patterns are a safety net.
+*.parquet
+*.sqlite
+*.sqlite3
+*.db
+*.fit
+*.xlsx
+*.xls
+*.csv
+# The strength planner's made-up test tables (M15): synthetic, never personal data.
+!tests/fixtures/strength/lifts.csv
+!tests/fixtures/strength/tables/*.csv
+*.zip
+raw/
+processed/
+inbox/
+backup/
+config.toml
+.env
+*.key
+
+# Journal app (Cloudflare Worker)
+node_modules/
+.wrangler/
+.dev.vars
