@@ -1,0 +1,234 @@
+# A made-up rules file for the tests (M15, D98). Every value here was chosen not to be anyone's
+# real program: the letters, kinds, bands, sets, reps, grades, rests and texts are invented.
+
+[rules]
+version = 7
+date = 2026-01-15
+title = "Made-up test method"
+note = "Not a real program."
+
+[letters]
+easy = "low"
+middle = "mid"
+hard = "top"
+easy_text = "plenty left (made up)"
+middle_text = "a little left (made up)"
+hard_text = "nothing left (made up)"
+
+[kinds.ones]
+label = "ones"
+reps = 1
+stop_from = "target"
+rule = "test-k1"
+
+[kinds.twos]
+label = "twos"
+reps = 2
+stop_from = "target"
+rule = "test-k2"
+
+[kinds.part]
+label = "part sets"
+from_table = true
+stop_from = "actual"
+rule = "test-k3"
+
+[kinds.most]
+label = "most sets"
+from_table = true
+stop_from = "actual"
+rule = "test-k4"
+
+[kinds.band]
+label = "band sets"
+range = true
+rule = "test-k5"
+
+[kinds.short]
+label = "short part sets"
+from_table = true
+table_kind = "part"
+reps_offset = -1
+stop_from = "actual"
+rule = "test-k6"
+
+[tiers.1]
+rm_rest_s = [200, 260]
+rest_s = [100, 150]
+warm_up = true
+rule = "test-t1"
+
+[tiers.2]
+rm_rest_s = [150, 200]
+rest_s = [80, 110]
+warm_up = true
+rule = "test-t2"
+
+[tiers.3]
+rest_s = [40, 70]
+warm_up = false
+letter = "middle"
+sets = [2, 5]
+ranges = [[6, 9], [9, 13], [13, 17]]
+total_margin = 4
+rule = "test-t3"
+
+[[follow_ups]]
+tier = 1
+rm = [1, 2]
+letter = "any"
+kind = "ones"
+rule = "test-f1"
+
+[[follow_ups]]
+tier = 1
+rm = [3, 5]
+letter = "easy"
+kind = "twos"
+rule = "test-f2"
+
+[[follow_ups]]
+tier = 1
+rm = [3, 5]
+letter = "any"
+kind = "ones"
+rule = "test-f3"
+
+[[follow_ups]]
+tier = 2
+rm = [3, 5]
+letter = "hard"
+kind = "ones"
+rule = "test-f4"
+
+[[follow_ups]]
+tier = 2
+rm = [3, "up"]
+letter = "easy"
+kind = "most"
+rule = "test-f5"
+
+[[follow_ups]]
+tier = 2
+rm = [6, "up"]
+letter = "hard"
+kind = "short"
+rule = "test-f7"
+
+[[follow_ups]]
+tier = 2
+rm = [3, "up"]
+letter = "any"
+kind = "part"
+rule = "test-f6"
+
+[stops]
+lowest = "middle"
+rest_bounds_extra = true
+rule = "test-s1"
+
+[adjust]
+order = ["fewer_reps", "longer_rest", "lighter"]
+longer_rest_s = 45
+rule = "test-a1"
+
+[harder]
+rest_top = true
+shift_letter = true
+cap_at_goal = true
+rule = "test-h1"
+
+[grade_steps.low]
+tier1 = "more_follow_ups"
+tier2 = "lighter"
+rule = "test-g1"
+
+[grade_steps.fine]
+tier1 = "by_phase"
+tier2 = "hold"
+stalling = "more_follow_ups"
+rule = "test-g2"
+
+[grade_steps.full]
+tier1 = "by_phase"
+tier2 = "more_follow_ups"
+rule = "test-g3"
+
+[grade_steps.over]
+tier1 = "more_reps"
+tier2 = "by_phase"
+rule = "test-g4"
+
+[phases]
+start = "accumulating"
+min_weeks = 3
+lowest_good = "fine"
+rule = "test-p1"
+
+[phases.accumulating]
+step = "more_reps"
+then = "more_follow_ups"
+switch_reps = -1
+switch_load = 3
+
+[phases.intensifying]
+step = "heavier"
+ends_after = 3
+effort_cut = 2
+
+[rm]
+letter = "middle"
+first_sessions = 3
+far_easier_load = 3
+harder_in_a_row = 3
+missed_lighter_after = 3
+rule = "test-r1"
+
+[range_sets]
+heavier_when_all_top = true
+rule = "test-b1"
+
+[warm_up]
+floor_kg = 15
+plain_percent = [30, 55, 80]
+plain_reps = [6, 4, 2]
+rule = "test-w1"
+
+[template]
+sessions = ["X", "Y", "Z"]
+rule = "test-l1"
+
+[[template.slots]]
+session = "X"
+tier = 1
+names = ["press"]
+reps = 4
+
+[[template.slots]]
+session = "X"
+tier = 2
+names = ["pull"]
+reps = 8
+
+[[template.slots]]
+session = "X"
+tier = 3
+range = [9, 13]
+
+[[template.slots]]
+session = "Y"
+tier = 1
+names = ["hinge"]
+reps = 4
+
+[[template.slots]]
+session = "Y"
+tier = 3
+range = [13, 17]
+
+[card]
+title = "Made-up in-session rules"
+rules = [
+  "Rate every set with a letter right after it (made up).",
+  "Follow-ups stop at the stop letter or the cap, whichever comes first (made up).",
+]

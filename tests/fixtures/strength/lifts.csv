@@ -1,0 +1,10 @@
+lift,tier,session,order,increment_kg,region,bodyweight,rm_reps,range_from,range_to,estimate_kg,estimate_note,warm_up
+Lift One,1,X,1,2.5,lower,no,4,,,80,made up,
+Lift Two,2,X,2,2.5,upper,no,8,,,50,made up,
+Lift Three,3,X,3,1,upper,no,,9,13,20,made up,
+Lift Four,1,Y,1,2.5,upper,no,4,,,60,,short
+Lift Five,2,Y,2,5,lower,no,8,,,90,,
+Lift Six,3,Y,3,2,lower,no,,13,17,30,,
+Lift Seven,1,Z,1,2.5,lower,no,4,,,100,,
+Lift Eight,2,Z,2,2.5,upper,yes,8,,,10,,
+Lift Nine,3,Z,3,1,other,no,,9,13,,,
