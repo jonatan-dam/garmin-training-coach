@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Training Journal</title>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="stylesheet" href="/app.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav role="tablist">
+        <button role="tab" data-tab="morning" aria-selected="true">Morning</button>
+        <button role="tab" data-tab="session" aria-selected="false">Session</button>
+        <button role="tab" data-tab="today" aria-selected="false">Today</button>
+        <button role="tab" data-tab="strength" aria-selected="false">Strength</button>
+      </nav>
+    </header>
+    <main>
+      <p id="status" role="status" hidden></p>
+      <div id="journal">
+        <form id="entry" novalidate>
+          <p id="instructions" class="hint"></p>
+          <label class="field">
+            <span class="label">Date</span>
+            <input type="date" id="entry-date" required />
+            <span class="hint" id="date-note"></span>
+          </label>
+          <div id="fields"></div>
+          <button type="submit" class="primary">Save</button>
+        </form>
+        <section>
+          <h2>Recent entries</h2>
+          <ul id="recent"></ul>
+        </section>
+      </div>
+      <div id="today" hidden></div>
+      <div id="strength" hidden></div>
+    </main>
+  </body>
+</html>

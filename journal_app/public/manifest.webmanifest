@@ -1,0 +1,8 @@
+{
+  "name": "Training Journal",
+  "short_name": "Journal",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f7f5",
+  "theme_color": "#2f6f4f"
+}
