@@ -1,6 +1,6 @@
 # Garmin training coach
 
-A personal project, built with Claude Code. It collects my training and health data from Garmin, nutrition logs from MacroFactor and a short daily check-in, and uses them to suggest how to adjust each day's training. Everything runs locally on my PC, with a Streamlit dashboard, plus a small phone app on Cloudflare Workers for the check-in and the day's plan.
+A personal project. It collects my training and health data from Garmin, nutrition logs from MacroFactor and a short daily check-in, and uses them to suggest how to adjust each day's training. Everything runs locally on my PC, with a Streamlit dashboard, plus a small phone app on Cloudflare Workers for the check-in and the day's plan.
 
 This is a public copy of a private repository. The development roadmap, Garmin's API specification and anything containing personal data are left out. The test data is made up, and so are the numbers in the mock-ups.
 
@@ -62,3 +62,5 @@ uv run coach dashboard
 ```
 
 The full list of commands is in [docs/usage.md](docs/usage.md), and the phone app setup is in [docs/journal_app_setup.md](docs/journal_app_setup.md).
+
+Built using Claude Code as a development tool.
